@@ -18,8 +18,12 @@ echo "${GV_LOG}>>>>>>>>> Running ${SCRIPT_NAME} ..."
 # Install google-cloud-cli.
     apt-get -y install google-cloud-cli
 
+# Install numpy for gcloud
+    ./gcp-numpy--install.sh
+
 # Log
     echo "${GV_LOG} * Install google-cloud-cli."
+    echo "${GV_LOG} * Install numpy for gcloud IAP tunnel performance."
 
 # Display version
     gcloud version | sed "s/^/${GV_LOG} * /"
