@@ -1,13 +1,8 @@
 * >>>>>>>>> Running inst-xtra-remmina.sh ...
-  * After this operation, 11.0 MB of additional disk space will be used.
-  * Install remmina.
-  * Need to remote desktop MS Windows machines.
-  * Disk size = 9016172K. Space Used = 11068K. Runtime = 00:00:00:03.
+  * Disk size = 9051228K. Space Used = 8K. Runtime = 00:00:00:01.
   * The following NEW packages will be installed:
   ```bash
-⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-11-23_14.04.06 ============
-💲 ./cld--shlog-pkg-installed-extract.sh /media/master/github/cust-live-deb/logs/inst-xtra-remmina.sh.log libavahi-glib1 libavahi-ui-gtk3-0
-libfreerdp3-3 libfreerdp-client3-3 libssh-4 libwinpr3-3 remmina
-remmina-common remmina-plugin-rdp @@@@@@@@@@EEEE cld--shlog-pkg-installed-extract.sh 👍
-EEEE@@@@@@@@@@
+⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_10.55.33 ============
+💲 ./cld--shlog-pkg-installed-extract.sh /media/master/github/cust-live-deb/logs/inst-xtra-remmina.sh.log @@@@@@@@@@EEEE cld--shlog-pkg-installed-extract.sh
+👍 EEEE@@@@@@@@@@
   ```

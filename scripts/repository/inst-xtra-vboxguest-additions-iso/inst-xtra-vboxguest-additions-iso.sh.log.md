@@ -7,10 +7,10 @@
   * Assumed packages installed: bzip2 & Xserver installed.
   * VirtualBox guest additions installed: version: 7.2.8 r173730.
   * Delete [K]. Space used could be negative due to this deletion.
-  * Disk size = 9236836K. Space Used = 220628K. Runtime = 00:00:02:12.
+  * Disk size = 9271896K. Space Used = 220624K. Runtime = 00:00:00:58.
   * The following NEW packages will be installed:
   ```bash
-⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-11-23_14.04.06 ============
+⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_10.55.33 ============
 💲 ./cld--shlog-pkg-installed-extract.sh /media/master/github/cust-live-deb/logs/inst-xtra-vboxguest-additions-iso.sh.log build-essential dkms
 dpkg-dev g++ g++-14 g++-14-x86-64-linux-gnu g++-x86-64-linux-gnu
 libc6-dev* libdpkg-perl libdw1t64 libstdc++-14-dev linux-headers-6.12.117+deb13-amd64

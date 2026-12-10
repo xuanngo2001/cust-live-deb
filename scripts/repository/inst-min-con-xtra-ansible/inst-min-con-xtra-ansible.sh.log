@@ -5,7 +5,7 @@ Reading state information...
 The following additional packages will be installed:
   ansible-core ca-certificates ieee-data libcbor0.10 libfido2-1
   libpython3-stdlib libpython3.13-minimal libpython3.13-stdlib libyaml-0-2
-  media-types openssh-client openssl python3 python3-bcrypt
+  media-types openssh-client openssh-common openssl python3 python3-bcrypt
   python3-cffi-backend python3-cryptography python3-dnspython python3-httplib2
   python3-jinja2 python3-markupsafe python3-minimal python3-netaddr
   python3-packaging python3-pyparsing python3-resolvelib python3-yaml
@@ -22,14 +22,14 @@ Recommended packages:
 The following NEW packages will be installed:
   ansible ansible-core ca-certificates ieee-data libcbor0.10 libfido2-1
   libpython3-stdlib libpython3.13-minimal libpython3.13-stdlib libyaml-0-2
-  media-types openssh-client openssl python3 python3-bcrypt
+  media-types openssh-client openssh-common openssl python3 python3-bcrypt
   python3-cffi-backend python3-cryptography python3-dnspython python3-httplib2
   python3-jinja2 python3-markupsafe python3-minimal python3-netaddr
   python3-packaging python3-pyparsing python3-resolvelib python3-yaml
   python3.13 python3.13-minimal sshpass
-0 upgraded, 30 newly installed, 0 to remove and 3 not upgraded.
-Need to get 33.3 MB of archives.
-After this operation, 275 MB of additional disk space will be used.
+0 upgraded, 31 newly installed, 0 to remove and 3 not upgraded.
+Need to get 33.5 MB of archives.
+After this operation, 276 MB of additional disk space will be used.
 Get:1 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libpython3.13-minimal amd64 3.13.5-2+deb13u5 [863 kB]
 Get:2 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3.13-minimal amd64 3.13.5-2+deb13u5 [2,225 kB]
 Get:3 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-minimal amd64 3.13.5-1 [27.2 kB]
@@ -42,28 +42,29 @@ Get:9 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 openssl a
 Get:10 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 ca-certificates all 20250419+deb13u1 [161 kB]
 Get:11 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libcbor0.10 amd64 0.10.2-2 [28.3 kB]
 Get:12 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libfido2-1 amd64 1.15.0-1+b1 [78.7 kB]
-Get:13 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 openssh-client amd64 1:10.3p1-1~bpo13+1 [1,022 kB]
-Get:14 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-bcrypt amd64 4.2.0-2.1+b1 [211 kB]
-Get:15 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-cffi-backend amd64 1.17.1-3 [93.4 kB]
-Get:16 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-cryptography amd64 43.0.0-3+deb13u1 [942 kB]
-Get:17 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-markupsafe amd64 2.1.5-1+b3 [14.0 kB]
-Get:18 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-jinja2 all 3.1.6-1 [107 kB]
-Get:19 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-packaging all 25.0-1 [56.6 kB]
-Get:20 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-resolvelib all 1.1.0-1 [28.9 kB]
-Get:21 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libyaml-0-2 amd64 0.2.5-2 [52.5 kB]
-Get:22 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-yaml amd64 6.0.2-1+b2 [136 kB]
-Get:23 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-dnspython all 2.7.0-1+deb13u1 [165 kB]
-Get:24 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-pyparsing all 3.1.2-1 [146 kB]
-Get:25 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-httplib2 all 0.22.0-1+deb13u1 [39.2 kB]
-Get:26 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 ieee-data all 20240722 [2,221 kB]
-Get:27 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-netaddr all 1.3.0-1 [356 kB]
-Get:28 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 ansible-core all 2.19.11-0+deb13u1 [1,373 kB]
-Get:29 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 ansible all 12.0.0+dfsg-0+deb13u1 [18.6 MB]
-Get:30 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 sshpass amd64 1.10-0.1 [12.7 kB]
+Get:13 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 openssh-common amd64 1:10.6p2-1~bpo13+1 [521 kB]
+Get:14 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 openssh-client amd64 1:10.6p2-1~bpo13+1 [710 kB]
+Get:15 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-bcrypt amd64 4.2.0-2.1+b1 [211 kB]
+Get:16 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-cffi-backend amd64 1.17.1-3 [93.4 kB]
+Get:17 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-cryptography amd64 43.0.0-3+deb13u1 [942 kB]
+Get:18 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-markupsafe amd64 2.1.5-1+b3 [14.0 kB]
+Get:19 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-jinja2 all 3.1.6-1 [107 kB]
+Get:20 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-packaging all 25.0-1 [56.6 kB]
+Get:21 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-resolvelib all 1.1.0-1 [28.9 kB]
+Get:22 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libyaml-0-2 amd64 0.2.5-2 [52.5 kB]
+Get:23 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-yaml amd64 6.0.2-1+b2 [136 kB]
+Get:24 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-dnspython all 2.7.0-1+deb13u1 [165 kB]
+Get:25 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-pyparsing all 3.1.2-1 [146 kB]
+Get:26 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-httplib2 all 0.22.0-1+deb13u1 [39.2 kB]
+Get:27 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 ieee-data all 20240722 [2,221 kB]
+Get:28 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 python3-netaddr all 1.3.0-1 [356 kB]
+Get:29 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 ansible-core all 2.19.11-0+deb13u1 [1,373 kB]
+Get:30 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 ansible all 12.0.0+dfsg-0+deb13u1 [18.6 MB]
+Get:31 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 sshpass amd64 1.10-0.1 [12.7 kB]
 Preconfiguring packages ...
-Fetched 33.3 MB in 0s (160 MB/s)
+Fetched 33.5 MB in 0s (139 MB/s)
 Selecting previously unselected package libpython3.13-minimal:amd64.
-(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 21011 files and directories currently installed.)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 21008 files and directories currently installed.)
 Preparing to unpack .../libpython3.13-minimal_3.13.5-2+deb13u5_amd64.deb ...
 Unpacking libpython3.13-minimal:amd64 (3.13.5-2+deb13u5) ...
 Selecting previously unselected package python3.13-minimal.
@@ -72,7 +73,7 @@ Unpacking python3.13-minimal (3.13.5-2+deb13u5) ...
 Setting up libpython3.13-minimal:amd64 (3.13.5-2+deb13u5) ...
 Setting up python3.13-minimal (3.13.5-2+deb13u5) ...
 Selecting previously unselected package python3-minimal.
-(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 21335 files and directories currently installed.)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 21332 files and directories currently installed.)
 Preparing to unpack .../python3-minimal_3.13.5-1_amd64.deb ...
 Unpacking python3-minimal (3.13.5-1) ...
 Selecting previously unselected package media-types.
@@ -89,7 +90,7 @@ Preparing to unpack .../libpython3-stdlib_3.13.5-1_amd64.deb ...
 Unpacking libpython3-stdlib:amd64 (3.13.5-1) ...
 Setting up python3-minimal (3.13.5-1) ...
 Selecting previously unselected package python3.
-(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 21788 files and directories currently installed.)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 21785 files and directories currently installed.)
 Preparing to unpack .../00-python3_3.13.5-1_amd64.deb ...
 Unpacking python3 (3.13.5-1) ...
 Selecting previously unselected package openssl.
@@ -104,59 +105,62 @@ Unpacking libcbor0.10:amd64 (0.10.2-2) ...
 Selecting previously unselected package libfido2-1:amd64.
 Preparing to unpack .../04-libfido2-1_1.15.0-1+b1_amd64.deb ...
 Unpacking libfido2-1:amd64 (1.15.0-1+b1) ...
+Selecting previously unselected package openssh-common.
+Preparing to unpack .../05-openssh-common_1%3a10.6p2-1~bpo13+1_amd64.deb ...
+Unpacking openssh-common (1:10.6p2-1~bpo13+1) ...
 Selecting previously unselected package openssh-client.
-Preparing to unpack .../05-openssh-client_1%3a10.3p1-1~bpo13+1_amd64.deb ...
-Unpacking openssh-client (1:10.3p1-1~bpo13+1) ...
+Preparing to unpack .../06-openssh-client_1%3a10.6p2-1~bpo13+1_amd64.deb ...
+Unpacking openssh-client (1:10.6p2-1~bpo13+1) ...
 Selecting previously unselected package python3-bcrypt.
-Preparing to unpack .../06-python3-bcrypt_4.2.0-2.1+b1_amd64.deb ...
+Preparing to unpack .../07-python3-bcrypt_4.2.0-2.1+b1_amd64.deb ...
 Unpacking python3-bcrypt (4.2.0-2.1+b1) ...
 Selecting previously unselected package python3-cffi-backend:amd64.
-Preparing to unpack .../07-python3-cffi-backend_1.17.1-3_amd64.deb ...
+Preparing to unpack .../08-python3-cffi-backend_1.17.1-3_amd64.deb ...
 Unpacking python3-cffi-backend:amd64 (1.17.1-3) ...
 Selecting previously unselected package python3-cryptography.
-Preparing to unpack .../08-python3-cryptography_43.0.0-3+deb13u1_amd64.deb ...
+Preparing to unpack .../09-python3-cryptography_43.0.0-3+deb13u1_amd64.deb ...
 Unpacking python3-cryptography (43.0.0-3+deb13u1) ...
 Selecting previously unselected package python3-markupsafe.
-Preparing to unpack .../09-python3-markupsafe_2.1.5-1+b3_amd64.deb ...
+Preparing to unpack .../10-python3-markupsafe_2.1.5-1+b3_amd64.deb ...
 Unpacking python3-markupsafe (2.1.5-1+b3) ...
 Selecting previously unselected package python3-jinja2.
-Preparing to unpack .../10-python3-jinja2_3.1.6-1_all.deb ...
+Preparing to unpack .../11-python3-jinja2_3.1.6-1_all.deb ...
 Unpacking python3-jinja2 (3.1.6-1) ...
 Selecting previously unselected package python3-packaging.
-Preparing to unpack .../11-python3-packaging_25.0-1_all.deb ...
+Preparing to unpack .../12-python3-packaging_25.0-1_all.deb ...
 Unpacking python3-packaging (25.0-1) ...
 Selecting previously unselected package python3-resolvelib.
-Preparing to unpack .../12-python3-resolvelib_1.1.0-1_all.deb ...
+Preparing to unpack .../13-python3-resolvelib_1.1.0-1_all.deb ...
 Unpacking python3-resolvelib (1.1.0-1) ...
 Selecting previously unselected package libyaml-0-2:amd64.
-Preparing to unpack .../13-libyaml-0-2_0.2.5-2_amd64.deb ...
+Preparing to unpack .../14-libyaml-0-2_0.2.5-2_amd64.deb ...
 Unpacking libyaml-0-2:amd64 (0.2.5-2) ...
 Selecting previously unselected package python3-yaml.
-Preparing to unpack .../14-python3-yaml_6.0.2-1+b2_amd64.deb ...
+Preparing to unpack .../15-python3-yaml_6.0.2-1+b2_amd64.deb ...
 Unpacking python3-yaml (6.0.2-1+b2) ...
 Selecting previously unselected package python3-dnspython.
-Preparing to unpack .../15-python3-dnspython_2.7.0-1+deb13u1_all.deb ...
+Preparing to unpack .../16-python3-dnspython_2.7.0-1+deb13u1_all.deb ...
 Unpacking python3-dnspython (2.7.0-1+deb13u1) ...
 Selecting previously unselected package python3-pyparsing.
-Preparing to unpack .../16-python3-pyparsing_3.1.2-1_all.deb ...
+Preparing to unpack .../17-python3-pyparsing_3.1.2-1_all.deb ...
 Unpacking python3-pyparsing (3.1.2-1) ...
 Selecting previously unselected package python3-httplib2.
-Preparing to unpack .../17-python3-httplib2_0.22.0-1+deb13u1_all.deb ...
+Preparing to unpack .../18-python3-httplib2_0.22.0-1+deb13u1_all.deb ...
 Unpacking python3-httplib2 (0.22.0-1+deb13u1) ...
 Selecting previously unselected package ieee-data.
-Preparing to unpack .../18-ieee-data_20240722_all.deb ...
+Preparing to unpack .../19-ieee-data_20240722_all.deb ...
 Unpacking ieee-data (20240722) ...
 Selecting previously unselected package python3-netaddr.
-Preparing to unpack .../19-python3-netaddr_1.3.0-1_all.deb ...
+Preparing to unpack .../20-python3-netaddr_1.3.0-1_all.deb ...
 Unpacking python3-netaddr (1.3.0-1) ...
 Selecting previously unselected package ansible-core.
-Preparing to unpack .../20-ansible-core_2.19.11-0+deb13u1_all.deb ...
+Preparing to unpack .../21-ansible-core_2.19.11-0+deb13u1_all.deb ...
 Unpacking ansible-core (2.19.11-0+deb13u1) ...
 Selecting previously unselected package ansible.
-Preparing to unpack .../21-ansible_12.0.0+dfsg-0+deb13u1_all.deb ...
+Preparing to unpack .../22-ansible_12.0.0+dfsg-0+deb13u1_all.deb ...
 Unpacking ansible (12.0.0+dfsg-0+deb13u1) ...
 Selecting previously unselected package sshpass.
-Preparing to unpack .../22-sshpass_1.10-0.1_amd64.deb ...
+Preparing to unpack .../23-sshpass_1.10-0.1_amd64.deb ...
 Unpacking sshpass (1.10-0.1) ...
 Setting up media-types (13.0.0) ...
 Setting up libcbor0.10:amd64 (0.10.2-2) ...
@@ -168,7 +172,8 @@ Setting up openssl (3.5.9-1~deb13u1) ...
 Setting up libpython3.13-stdlib:amd64 (3.13.5-2+deb13u5) ...
 Setting up libpython3-stdlib:amd64 (3.13.5-1) ...
 Setting up python3.13 (3.13.5-2+deb13u5) ...
-Setting up openssh-client (1:10.3p1-1~bpo13+1) ...
+Setting up openssh-common (1:10.6p2-1~bpo13+1) ...
+Setting up openssh-client (1:10.6p2-1~bpo13+1) ...
 Creating group '_ssh' with GID 990.
 Created symlink '/etc/systemd/user/sockets.target.wants/ssh-agent.socket' → '/usr/lib/systemd/user/ssh-agent.socket'.
 Setting up python3 (3.13.5-1) ...
@@ -206,4 +211,4 @@ python3-cffi-backend set to manually installed.
 0 upgraded, 0 newly installed, 0 to remove and 3 not upgraded.
 CLDS: * Install ansible.
 CLDS: * sshpass: to allow passing username and password on the fly.
-CLDS: * Disk size = 2338248K. Space Used = 581428K. Runtime = 00:00:00:24.
+CLDS: * Disk size = 2339568K. Space Used = 582608K. Runtime = 00:00:00:26.
