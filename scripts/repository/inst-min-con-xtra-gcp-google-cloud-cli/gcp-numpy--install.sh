@@ -11,7 +11,7 @@ CURR_EXEC_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 echo "⭐ ============ ${this_script}: ${DATE_TIME_STR} ============"
 echo "💲 ./${this_script} $*"
 
-
+"$(gcloud info --format='value(basic.python_location)')" -m pip install --upgrade pip
 "$(gcloud info --format='value(basic.python_location)')" -m pip install numpy
 "$(gcloud info --format='value(basic.python_location)')" -c "import numpy; print(numpy.__version__)"
 
