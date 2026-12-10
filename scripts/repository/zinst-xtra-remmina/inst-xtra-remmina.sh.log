@@ -1,0 +1,21 @@
+CLDS:>>>>>>>>> Running inst-xtra-remmina.sh ...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Solving dependencies...
+Some packages could not be installed. This may mean that you have
+requested an impossible situation or if you are using the unstable
+distribution that some required packages have not yet been created
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+
+The following packages have unmet dependencies:
+ remmina-plugin-rdp : Depends: libwebkit2gtk-4.1-0 (>= 2.19.1) but it is not installable
+E: Unable to correct problems, you have held broken packages.
+E: The following information from --solver 3.0 may provide additional context:
+   Unable to satisfy dependencies. Reached two conflicting decisions:
+   1. remmina-plugin-rdp:amd64=1.4.44+dfsg-1~bpo13+1 is selected for install
+   2. remmina-plugin-rdp:amd64=1.4.44+dfsg-1~bpo13+1 Depends libwebkit2gtk-4.1-0 (>= 2.19.1)
+      but none of the choices are installable:
+      [no choices]
+CLDS: * Disk size = 9083304K. Space Used = 4K. Runtime = 00:00:00:01.

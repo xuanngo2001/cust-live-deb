@@ -4,10 +4,10 @@
   * Insert gsimplecal in JWM system tray.
   * Overwrite gtk calendar style: home/.config/gtk-3.0/gtk.css.
   * Overwrite gsimplecal configuration: home/.config/gsimplecal/config.
-  * Disk size = 7823280K. Space Used = 160K. Runtime = 00:00:00:02.
+  * Disk size = 7855020K. Space Used = 172K. Runtime = 00:00:00:01.
   * The following NEW packages will be installed:
   ```bash
-⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_10.55.32 ============
+⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_15.00.10 ============
 💲 ./cld--shlog-pkg-installed-extract.sh /media/master/github/cust-live-deb/logs/inst-std-system-xtra-gsimplecal.sh.log gsimplecal @@@@@@@@@@EEEE
 cld--shlog-pkg-installed-extract.sh 👍 EEEE@@@@@@@@@@
   ```

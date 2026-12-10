@@ -11,10 +11,10 @@
   * gcloud-crc32c 1.0.1
   * gsutil 5.38
   * preview 2026.12.04
-  * Disk size = 4092044K. Space Used = 1073284K. Runtime = 00:00:00:51.
+  * Disk size = 4123848K. Space Used = 1073296K. Runtime = 00:00:00:53.
   * The following NEW packages will be installed:
   ```bash
-⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_10.55.29 ============
+⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_15.00.06 ============
 💲 ./cld--shlog-pkg-installed-extract.sh /media/master/github/cust-live-deb/logs/inst-min-con-xtra-gcp-google-cloud-cli.sh.log google-cloud-cli @@@@@@@@@@EEEE
 cld--shlog-pkg-installed-extract.sh 👍 EEEE@@@@@@@@@@
   ```

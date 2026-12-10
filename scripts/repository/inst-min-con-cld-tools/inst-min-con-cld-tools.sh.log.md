@@ -1,9 +1,9 @@
 * >>>>>>>>> Running inst-min-con-cld-tools.sh ...
   * After this operation, 1,428 kB of additional disk space will be used.
-  * Disk size = 1100964K. Space Used = 2420K. Runtime = 00:00:00:08.
+  * Disk size = 1132796K. Space Used = 2432K. Runtime = 00:00:00:11.
   * The following NEW packages will be installed:
   ```bash
-⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_10.55.27 ============
+⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_15.00.04 ============
 💲 ./cld--shlog-pkg-installed-extract.sh /media/master/github/cust-live-deb/logs/inst-min-con-cld-tools.sh.log dmsetup libdevmapper1.02.1
 libparted2t64 parted util-linux* @@@@@@@@@@EEEE cld--shlog-pkg-installed-extract.sh
 👍 EEEE@@@@@@@@@@

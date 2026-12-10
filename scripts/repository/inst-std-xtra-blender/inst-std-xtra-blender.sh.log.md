@@ -4,10 +4,10 @@
   * Install blender3d.
   * Insert Blender 3D menu in Graphics.
   * http://download.blender.org/release/
-  * Disk size = 8445044K. Space Used = 605236K. Runtime = 00:00:00:10.
+  * Disk size = 8476780K. Space Used = 605256K. Runtime = 00:00:00:11.
   * The following NEW packages will be installed:
   ```bash
-⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_10.55.32 ============
+⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_15.00.10 ============
 💲 ./cld--shlog-pkg-installed-extract.sh /media/master/github/cust-live-deb/logs/inst-std-xtra-blender.sh.log blender blender-data
 dcmtk-data fonts-dejavu fonts-dejavu-extra gdal-data gdal-plugins
 iso-codes libaec0 libarmadillo14 libarpack2t64 libblosc1

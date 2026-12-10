@@ -214,7 +214,7 @@ perl: warning: Falling back to the standard locale ("C").
 locale: Cannot set LC_CTYPE to default locale: No such file or directory
 locale: Cannot set LC_MESSAGES to default locale: No such file or directory
 locale: Cannot set LC_ALL to default locale: No such file or directory
-Fetched 957 kB in 0s (39.1 MB/s)
+Fetched 957 kB in 0s (43.5 MB/s)
 Selecting previously unselected package libdbus-1-3:amd64.
 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 7812 files and directories currently installed.)
 Preparing to unpack .../0-libdbus-1-3_1.16.2-2_amd64.deb ...
@@ -262,34 +262,46 @@ Reading state information...
 The following additional packages will be installed:
   busybox dracut-install initramfs-tools initramfs-tools-bin
   initramfs-tools-core klibc-utils libklibc linux-base
-  linux-image-6.12.117+deb13-amd64 live-boot-initramfs-tools rsync
+  linux-base-7.3.4+deb13-amd64 linux-base-amd64 linux-binary-7.3.4+deb13-amd64
+  linux-image-7.3.4+deb13-amd64 linux-modules-7.3.4+deb13-amd64
+  linux-modules-amd64 linux-sysctl-defaults live-boot-initramfs-tools rsync
 Suggested packages:
-  bash-completion firmware-linux-free linux-doc-6.12 debian-kernel-handbook
-  grub-pc | grub-efi-amd64 | extlinux cryptsetup curlftpfs httpfs2 wget
+  bash-completion debian-kernel-handbook firmware-linux-free grub-pc
+  | grub-efi-amd64 | extlinux linux-doc-7.3 cryptsetup curlftpfs httpfs2 wget
   openssh-client openssh-server python3 python3-braceexpand
 Recommended packages:
   zstd apparmor live-boot-doc live-tools uuid-runtime
 The following NEW packages will be installed:
   busybox dracut-install initramfs-tools initramfs-tools-bin
   initramfs-tools-core klibc-utils libklibc linux-base
-  linux-image-6.12.117+deb13-amd64 linux-image-amd64 live-boot
+  linux-base-7.3.4+deb13-amd64 linux-base-amd64 linux-binary-7.3.4+deb13-amd64
+  linux-image-7.3.4+deb13-amd64 linux-image-amd64
+  linux-modules-7.3.4+deb13-amd64 linux-modules-amd64 live-boot
   live-boot-initramfs-tools rsync
-0 upgraded, 13 newly installed, 0 to remove and 3 not upgraded.
-Need to get 110 MB of archives.
-After this operation, 115 MB of additional disk space will be used.
-Get:1 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 linux-base all 4.12.1 [25.5 kB]
+The following packages will be upgraded:
+  linux-sysctl-defaults
+1 upgraded, 18 newly installed, 0 to remove and 2 not upgraded.
+Need to get 123 MB of archives.
+After this operation, 128 MB of additional disk space will be used.
+Get:1 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 linux-base all 4.17~bpo13+1 [26.8 kB]
 Get:2 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 dracut-install amd64 106-6 [37.8 kB]
 Get:3 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 initramfs-tools-bin amd64 0.148.4 [17.5 kB]
 Get:4 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libklibc amd64 2.0.14-1 [44.8 kB]
 Get:5 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 klibc-utils amd64 2.0.14-1 [95.1 kB]
 Get:6 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 initramfs-tools-core all 0.148.4 [50.7 kB]
 Get:7 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 initramfs-tools all 0.148.4 [17.4 kB]
-Get:8 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 linux-image-6.12.117+deb13-amd64 amd64 6.12.117-1 [108 MB]
-Get:9 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 rsync amd64 3.5.0+ds1-0+deb13u2 [502 kB]
-Get:10 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 busybox amd64 1:1.37.0-6+b9 [485 kB]
-Get:11 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 linux-image-amd64 amd64 6.12.117-1 [1476 B]
-Get:12 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 live-boot-initramfs-tools all 1:20250815~deb13u1 [6400 B]
-Get:13 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 live-boot all 1:20250815~deb13u1 [31.2 kB]
+Get:8 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 linux-base-7.3.4+deb13-amd64 amd64 7.3.4-1~bpo13+1 [1077 kB]
+Get:9 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 linux-binary-7.3.4+deb13-amd64 amd64 7.3.4-1~bpo13+1 [14.1 MB]
+Get:10 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 linux-modules-7.3.4+deb13-amd64 amd64 7.3.4-1~bpo13+1 [107 MB]
+Get:11 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 linux-image-7.3.4+deb13-amd64 amd64 7.3.4-1~bpo13+1 [1900 B]
+Get:12 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 rsync amd64 3.5.0+ds1-0+deb13u2 [502 kB]
+Get:13 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 linux-sysctl-defaults all 4.17~bpo13+1 [6040 B]
+Get:14 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 busybox amd64 1:1.37.0-6+b9 [485 kB]
+Get:15 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 linux-base-amd64 amd64 7.3.4-1~bpo13+1 [1228 B]
+Get:16 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 linux-modules-amd64 amd64 7.3.4-1~bpo13+1 [1020 B]
+Get:17 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 linux-image-amd64 amd64 7.3.4-1~bpo13+1 [1500 B]
+Get:18 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 live-boot-initramfs-tools all 1:20250815~deb13u1 [6400 B]
+Get:19 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 live-boot all 1:20250815~deb13u1 [31.2 kB]
 perl: warning: Setting locale failed.
 perl: warning: Please check that your locale settings:
 	LANGUAGE = (unset),
@@ -313,11 +325,11 @@ locale: Cannot set LC_CTYPE to default locale: No such file or directory
 locale: Cannot set LC_MESSAGES to default locale: No such file or directory
 locale: Cannot set LC_ALL to default locale: No such file or directory
 Preconfiguring packages ...
-Fetched 110 MB in 1s (151 MB/s)
+Fetched 123 MB in 1s (102 MB/s)
 Selecting previously unselected package linux-base.
 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 8058 files and directories currently installed.)
-Preparing to unpack .../0-linux-base_4.12.1_all.deb ...
-Unpacking linux-base (4.12.1) ...
+Preparing to unpack .../0-linux-base_4.17~bpo13+1_all.deb ...
+Unpacking linux-base (4.17~bpo13+1) ...
 Selecting previously unselected package dracut-install.
 Preparing to unpack .../1-dracut-install_106-6_amd64.deb ...
 Unpacking dracut-install (106-6) ...
@@ -336,55 +348,80 @@ Unpacking initramfs-tools-core (0.148.4) ...
 Selecting previously unselected package initramfs-tools.
 Preparing to unpack .../6-initramfs-tools_0.148.4_all.deb ...
 Unpacking initramfs-tools (0.148.4) ...
-Setting up linux-base (4.12.1) ...
+Selecting previously unselected package linux-base-7.3.4+deb13-amd64.
+Preparing to unpack .../7-linux-base-7.3.4+deb13-amd64_7.3.4-1~bpo13+1_amd64.deb ...
+Unpacking linux-base-7.3.4+deb13-amd64 (7.3.4-1~bpo13+1) ...
+Selecting previously unselected package linux-binary-7.3.4+deb13-amd64.
+Preparing to unpack .../8-linux-binary-7.3.4+deb13-amd64_7.3.4-1~bpo13+1_amd64.deb ...
+Unpacking linux-binary-7.3.4+deb13-amd64 (7.3.4-1~bpo13+1) ...
+Selecting previously unselected package linux-modules-7.3.4+deb13-amd64.
+Preparing to unpack .../9-linux-modules-7.3.4+deb13-amd64_7.3.4-1~bpo13+1_amd64.deb ...
+Unpacking linux-modules-7.3.4+deb13-amd64 (7.3.4-1~bpo13+1) ...
+Setting up linux-base (4.17~bpo13+1) ...
 locale: Cannot set LC_CTYPE to default locale: No such file or directory
 locale: Cannot set LC_MESSAGES to default locale: No such file or directory
 locale: Cannot set LC_ALL to default locale: No such file or directory
-Selecting previously unselected package linux-image-6.12.117+deb13-amd64.
-(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 8200 files and directories currently installed.)
-Preparing to unpack .../0-linux-image-6.12.117+deb13-amd64_6.12.117-1_amd64.deb ...
-Unpacking linux-image-6.12.117+deb13-amd64 (6.12.117-1) ...
+Selecting previously unselected package linux-image-7.3.4+deb13-amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 13395 files and directories currently installed.)
+Preparing to unpack .../0-linux-image-7.3.4+deb13-amd64_7.3.4-1~bpo13+1_amd64.deb ...
+Unpacking linux-image-7.3.4+deb13-amd64 (7.3.4-1~bpo13+1) ...
 Selecting previously unselected package rsync.
 Preparing to unpack .../1-rsync_3.5.0+ds1-0+deb13u2_amd64.deb ...
 Unpacking rsync (3.5.0+ds1-0+deb13u2) ...
+Preparing to unpack .../2-linux-sysctl-defaults_4.17~bpo13+1_all.deb ...
+Unpacking linux-sysctl-defaults (4.17~bpo13+1) over (4.12.1) ...
 Selecting previously unselected package busybox.
-Preparing to unpack .../2-busybox_1%3a1.37.0-6+b9_amd64.deb ...
+Preparing to unpack .../3-busybox_1%3a1.37.0-6+b9_amd64.deb ...
 Unpacking busybox (1:1.37.0-6+b9) ...
+Selecting previously unselected package linux-base-amd64.
+Preparing to unpack .../4-linux-base-amd64_7.3.4-1~bpo13+1_amd64.deb ...
+Unpacking linux-base-amd64 (7.3.4-1~bpo13+1) ...
+Selecting previously unselected package linux-modules-amd64.
+Preparing to unpack .../5-linux-modules-amd64_7.3.4-1~bpo13+1_amd64.deb ...
+Unpacking linux-modules-amd64 (7.3.4-1~bpo13+1) ...
 Selecting previously unselected package linux-image-amd64.
-Preparing to unpack .../3-linux-image-amd64_6.12.117-1_amd64.deb ...
-Unpacking linux-image-amd64 (6.12.117-1) ...
+Preparing to unpack .../6-linux-image-amd64_7.3.4-1~bpo13+1_amd64.deb ...
+Unpacking linux-image-amd64 (7.3.4-1~bpo13+1) ...
 Selecting previously unselected package live-boot-initramfs-tools.
-Preparing to unpack .../4-live-boot-initramfs-tools_1%3a20250815~deb13u1_all.deb ...
+Preparing to unpack .../7-live-boot-initramfs-tools_1%3a20250815~deb13u1_all.deb ...
 Unpacking live-boot-initramfs-tools (1:20250815~deb13u1) ...
 Selecting previously unselected package live-boot.
-Preparing to unpack .../5-live-boot_1%3a20250815~deb13u1_all.deb ...
+Preparing to unpack .../8-live-boot_1%3a20250815~deb13u1_all.deb ...
 Unpacking live-boot (1:20250815~deb13u1) ...
+Setting up linux-base-7.3.4+deb13-amd64 (7.3.4-1~bpo13+1) ...
+Setting up linux-modules-7.3.4+deb13-amd64 (7.3.4-1~bpo13+1) ...
 Setting up busybox (1:1.37.0-6+b9) ...
 Setting up libklibc:amd64 (2.0.14-1) ...
+Setting up linux-sysctl-defaults (4.17~bpo13+1) ...
+Setting up linux-binary-7.3.4+deb13-amd64 (7.3.4-1~bpo13+1) ...
 Setting up dracut-install (106-6) ...
+Setting up linux-base-amd64 (7.3.4-1~bpo13+1) ...
 Setting up klibc-utils (2.0.14-1) ...
 No diversion 'diversion of /usr/share/initramfs-tools/hooks/klibc to /usr/share/initramfs-tools/hooks/klibc^i-t by klibc-utils', none removed.
 Setting up rsync (3.5.0+ds1-0+deb13u2) ...
 Running in chroot, ignoring request.
 Setting up initramfs-tools-bin (0.148.4) ...
+Setting up linux-modules-amd64 (7.3.4-1~bpo13+1) ...
 Setting up initramfs-tools-core (0.148.4) ...
 Setting up initramfs-tools (0.148.4) ...
 update-initramfs: deferring update (trigger activated)
-Setting up linux-image-6.12.117+deb13-amd64 (6.12.117-1) ...
-I: /vmlinuz.old is now a symlink to boot/vmlinuz-6.12.117+deb13-amd64
-I: /initrd.img.old is now a symlink to boot/initrd.img-6.12.117+deb13-amd64
-I: /vmlinuz is now a symlink to boot/vmlinuz-6.12.117+deb13-amd64
-I: /initrd.img is now a symlink to boot/initrd.img-6.12.117+deb13-amd64
-/etc/kernel/postinst.d/initramfs-tools:
-update-initramfs: Generating /boot/initrd.img-6.12.117+deb13-amd64
-W: No zstd in /usr/bin:/sbin:/bin, using gzip
-live-boot: core filesystems dm-verity devices utils udev blockdev dns.
 Setting up live-boot-initramfs-tools (1:20250815~deb13u1) ...
 update-initramfs: deferring update (trigger activated)
-Setting up linux-image-amd64 (6.12.117-1) ...
+Setting up linux-image-7.3.4+deb13-amd64 (7.3.4-1~bpo13+1) ...
+I: /vmlinuz.old is now a symlink to boot/vmlinuz-7.3.4+deb13-amd64
+I: /initrd.img.old is now a symlink to boot/initrd.img-7.3.4+deb13-amd64
+I: /vmlinuz is now a symlink to boot/vmlinuz-7.3.4+deb13-amd64
+I: /initrd.img is now a symlink to boot/initrd.img-7.3.4+deb13-amd64
+/etc/kernel/postinst.d/initramfs-tools:
+update-initramfs: Generating /boot/initrd.img-7.3.4+deb13-amd64
+W: No zstd in /usr/bin:/sbin:/bin, using gzip
+live-boot: core filesystems dm-verity devices utils udev blockdev dns.
+Setting up linux-image-amd64 (7.3.4-1~bpo13+1) ...
 Setting up live-boot (1:20250815~deb13u1) ...
+Processing triggers for systemd (257.13-1~deb13u1) ...
+Processing triggers for procps (2:4.0.4-9) ...
 Processing triggers for initramfs-tools (0.148.4) ...
-update-initramfs: Generating /boot/initrd.img-6.12.117+deb13-amd64
+update-initramfs: Generating /boot/initrd.img-7.3.4+deb13-amd64
 W: No zstd in /usr/bin:/sbin:/bin, using gzip
 live-boot: core filesystems dm-verity devices utils udev blockdev dns.
 './cld' -> '/usr/local/cld'
@@ -462,43 +499,40 @@ live-boot: core filesystems dm-verity devices utils udev blockdev dns.
 Desired=Unknown/Install/Remove/Purge/Hold
 | Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
 |/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
-||/ Name                                      Version      Architecture Description
-+++-=========================================-============-============-===================================
-ii  linux-image-6.12.117+deb13-amd64          6.12.117-1   amd64        Linux 6.12 for 64-bit PCs (signed)
-un  linux-image-6.12.117+deb13-amd64-unsigned <none>       <none>       (no description available)
-ii  linux-image-amd64                         6.12.117-1   amd64        Linux for 64-bit PCs (meta-package)
-un  linux-image-generic                       <none>       <none>       (no description available)
-total 53324
--rw-r--r-- 1 root root       83 Nov 12 09:30 System.map-6.12.117+deb13-amd64
--rw-r--r-- 1 root root   283598 Nov 12 09:30 config-6.12.117+deb13-amd64
--rw-r--r-- 1 root root 42137327 Dec 10 15:32 initrd.img-6.12.117+deb13-amd64
--rw-r--r-- 1 root root 12171200 Nov 12 09:30 vmlinuz-6.12.117+deb13-amd64
-e0a6c09212a19ed48183a052eab847e7  /boot/System.map-6.12.117+deb13-amd64
-d9e6195ee3b754a9aac598d1d68b5812  /boot/config-6.12.117+deb13-amd64
-65640e7ef9555e309677d4460d5d802a  /boot/initrd.img-6.12.117+deb13-amd64
-dfc09240725768f524ddc889768b72ab  /boot/vmlinuz-6.12.117+deb13-amd64
+||/ Name                          Version         Architecture Description
++++-=============================-===============-============-===================================
+ii  linux-image-7.3.4+deb13-amd64 7.3.4-1~bpo13+1 amd64        Linux 7.3.4 for 64-bit PCs
+ii  linux-image-amd64             7.3.4-1~bpo13+1 amd64        Linux for 64-bit PCs (meta-package)
+un  linux-image-generic           <none>          <none>       (no description available)
+total 60480
+-rw-r--r-- 2 root root   300012 Nov 15 22:30 config-7.3.4+deb13-amd64
+-rw-r--r-- 1 root root 47117134 Dec 10 19:34 initrd.img-7.3.4+deb13-amd64
+-rw-r--r-- 2 root root 14505920 Nov 15 22:30 vmlinuz-7.3.4+deb13-amd64
+5fb87753b4b8e386b07586b061b1cbb4  /boot/config-7.3.4+deb13-amd64
+692cad2c1ea562480d57720c539eef54  /boot/initrd.img-7.3.4+deb13-amd64
+a25cf6730dab665f0faf190a685d27e4  /boot/vmlinuz-7.3.4+deb13-amd64
 total 48
 lrwxrwxrwx   1 root root    7 Nov  8 20:20 bin -> usr/bin
-drwxr-xr-x   2 root root 4096 Dec 10 15:32 boot
-drwxr-xr-x  18 root root 4080 Dec 10 14:16 dev
-drwxr-xr-x  51 root root 4096 Dec 10 15:31 etc
+drwxr-xr-x   2 root root 4096 Dec 10 19:34 boot
+drwxr-xr-x  18 root root 4060 Dec 10 18:18 dev
+drwxr-xr-x  51 root root 4096 Dec 10 19:34 etc
 drwxr-xr-x   2 root root 4096 Nov  8 20:20 home
-lrwxrwxrwx   1 root root   36 Dec 10 15:31 initrd.img -> boot/initrd.img-6.12.117+deb13-amd64
+lrwxrwxrwx   1 root root   33 Dec 10 19:34 initrd.img -> boot/initrd.img-7.3.4+deb13-amd64
 lrwxrwxrwx   1 root root    7 Nov  8 20:20 lib -> usr/lib
 lrwxrwxrwx   1 root root    9 Nov  8 20:20 lib64 -> usr/lib64
-drwxr-xr-x   2 root root 4096 Dec 10 15:31 media
-drwxr-xr-x   2 root root 4096 Dec 10 15:31 mnt
-drwxr-xr-x   2 root root 4096 Dec 10 15:31 opt
-dr-xr-xr-x 409 root root    0 Dec 10 15:31 proc
-drwx------   4 root root 4096 Dec 10 15:31 root
-drwxr-xr-x   8 root root 4096 Dec 10 15:31 run
+drwxr-xr-x   2 root root 4096 Dec 10 19:34 media
+drwxr-xr-x   2 root root 4096 Dec 10 19:34 mnt
+drwxr-xr-x   2 root root 4096 Dec 10 19:34 opt
+dr-xr-xr-x 377 root root    0 Dec 10 19:34 proc
+drwx------   4 root root 4096 Dec 10 19:34 root
+drwxr-xr-x   8 root root 4096 Dec 10 19:34 run
 lrwxrwxrwx   1 root root    8 Nov  8 20:20 sbin -> usr/sbin
-drwxr-xr-x   2 root root 4096 Dec 10 15:31 srv
-dr-xr-xr-x  13 root root    0 Dec 10 14:15 sys
-drwxrwxrwt   2 root root 4096 Dec 10 15:31 tmp
-drwxr-xr-x  12 root root 4096 Dec 10 15:31 usr
-drwxr-xr-x  11 root root 4096 Dec 10 15:31 var
-lrwxrwxrwx   1 root root   33 Dec 10 15:31 vmlinuz -> boot/vmlinuz-6.12.117+deb13-amd64
+drwxr-xr-x   2 root root 4096 Dec 10 19:34 srv
+dr-xr-xr-x  13 root root    0 Dec 10 18:17 sys
+drwxrwxrwt   2 root root 4096 Dec 10 19:34 tmp
+drwxr-xr-x  12 root root 4096 Dec 10 19:34 usr
+drwxr-xr-x  11 root root 4096 Dec 10 19:34 var
+lrwxrwxrwx   1 root root   30 Dec 10 19:34 vmlinuz -> boot/vmlinuz-7.3.4+deb13-amd64
 CLDS: * Generate dbus-uuidgen to /var/lib/dbus/machine-id.
-CLDS: * Installed Linux image: linux-image-6.12.117+deb13-amd64.
-CLDS: * Disk size = 982140K. Space Used = 280856K. Runtime = 00:00:00:24.
+CLDS: * Installed Linux image: linux-image-7.3.4+deb13-amd64.
+CLDS: * Disk size = 1013956K. Space Used = 312692K. Runtime = 00:00:00:29.
