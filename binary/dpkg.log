@@ -19,8 +19,8 @@ ii  apt                                  3.0.4                                 a
 ii  apt-transport-https                  3.0.4                                 all          transitional package for https support
 ii  apt-utils                            3.0.4                                 amd64        package management related utility programs
 ii  aptly                                1.6.2-1~bpo13+1                       amd64        Swiss army knife for Debian repository management - main package
-ii  at-spi2-common                       2.62.1-1~bpo13+1                      all          Assistive Technology Service Provider Interface (common files)
-ii  at-spi2-core                         2.62.1-1~bpo13+1                      amd64        Assistive Technology Service Provider Interface (D-Bus core)
+ii  at-spi2-common                       2.62.2-1~bpo13+1                      all          Assistive Technology Service Provider Interface (common files)
+ii  at-spi2-core                         2.62.2-1~bpo13+1                      amd64        Assistive Technology Service Provider Interface (D-Bus core)
 ii  atmel-firmware                       1.3-7.1                               all          Firmware for Atmel at76c50x wireless networking chips.
 ii  b43-fwcutter                         1:019-14                              amd64        utility for extracting Broadcom 43xx firmware
 ii  base-files                           13.8+deb13u8                          amd64        Debian base system miscellaneous files
@@ -56,7 +56,7 @@ ii  cpp-14-x86-64-linux-gnu              14.2.0-19                             a
 ii  cpp-x86-64-linux-gnu                 4:14.2.0-1                            amd64        GNU C preprocessor (cpp) for the amd64 architecture
 ii  cron                                 3.0pl1-197                            amd64        process scheduling daemon
 ii  cron-daemon-common                   3.0pl1-197                            all          process scheduling daemon's configuration files
-ii  curl                                 8.21.0-2~bpo13+1                      amd64        command line tool for transferring data with URL syntax
+ii  curl                                 8.23.0-2~bpo13+1                      amd64        command line tool for transferring data with URL syntax
 ii  dash                                 0.5.12-12                             amd64        POSIX-compliant shell
 ii  dbus                                 1.16.2-2                              amd64        simple interprocess messaging system (system message bus)
 ii  dbus-bin                             1.16.2-2                              amd64        simple interprocess messaging system (command line utilities)
@@ -76,7 +76,7 @@ ii  debootstrap                          1.0.141                               a
 ii  default-jre                          2:1.21-76                             amd64        Standard Java or Java compatible Runtime
 ii  default-jre-headless                 2:1.21-76                             amd64        Standard Java or Java compatible Runtime (headless)
 ii  desktop-file-utils                   0.28-1                                amd64        Utilities for .desktop files
-ii  dhcpcd-base                          1:10.5.2-6~bpo13+1                    amd64        DHCPv4 and DHCPv6 dual-stack client (binaries and exit hooks)
+ii  dhcpcd-base                          1:10.5.3-2~bpo13+1                    amd64        DHCPv4 and DHCPv6 dual-stack client (binaries and exit hooks)
 ii  dialog                               1.3-20250116-1                        amd64        Displays user-friendly dialog boxes from shell scripts
 ii  diffutils                            1:3.10-4                              amd64        File comparison utilities
 ii  dirmngr                              2.4.7-21+deb13u1+b5                   amd64        GNU privacy guard - network certificate management service
@@ -86,9 +86,9 @@ ii  dkms                                 3.2.2-1~deb13u1                       a
 ii  dmidecode                            3.6-2                                 amd64        SMBIOS/DMI table decoder
 ii  dmsetup                              2:1.02.205-2                          amd64        Linux Kernel Device Mapper userspace library
 ii  docker-buildx-plugin                 0.39.1-1~debian.13~trixie             amd64        Docker Buildx plugin extends build capabilities with BuildKit.
-ii  docker-ce                            5:29.10.0-1~debian.13~trixie          amd64        Docker: the open-source application container engine
-ii  docker-ce-cli                        5:29.10.0-1~debian.13~trixie          amd64        Docker CLI: the open-source application container engine
-ii  docker-compose-plugin                5.8.0-1~debian.13~trixie              amd64        Docker Compose (V2) plugin for the Docker CLI.
+ii  docker-ce                            5:29.10.1-1~debian.13~trixie          amd64        Docker: the open-source application container engine
+ii  docker-ce-cli                        5:29.10.1-1~debian.13~trixie          amd64        Docker CLI: the open-source application container engine
+ii  docker-compose-plugin                5.8.1-1~debian.13~trixie              amd64        Docker Compose (V2) plugin for the Docker CLI.
 ii  dosfstools                           4.2-1.2                               amd64        utilities for making and checking MS-DOS FAT filesystems
 ii  dpkg                                 1.22.22                               amd64        Debian package management system
 ii  dpkg-dev                             1.22.22                               all          Debian package development tools
@@ -98,7 +98,7 @@ ii  exfat-fuse                           1.4.0-3+b1                            a
 ii  exo-utils                            4.20.0-1                              amd64        Utility files for libexo
 ii  fdisk                                2.41.5-0+deb13u1                      amd64        collection of partitioning utilities
 ii  feh                                  3.10.3-1                              amd64        imlib2 based image viewer
-ii  ffmpeg                               10:7.1.5-dmo1+deb13u1                 amd64        audio/video encoder, streaming server & audio/video file converter
+ii  ffmpeg                               10:7.1.6-dmo1+deb13u1                 amd64        audio/video encoder, streaming server & audio/video file converter
 ii  file                                 1:5.46-5                              amd64        Recognize the type of data in a file using "magic" numbers
 ii  findimagedupes                       2.20.1-3+b3                           amd64        Finds visually similar or duplicate images
 ii  findutils                            4.10.0-3                              amd64        utilities for finding files--find, xargs
@@ -147,9 +147,9 @@ ii  gcc-14-x86-64-linux-gnu              14.2.0-19                             a
 ii  gcc-x86-64-linux-gnu                 4:14.2.0-1                            amd64        GNU C compiler for the amd64 architecture
 ii  gdal-data                            3.10.3+dfsg-1                         all          Geospatial Data Abstraction Library - Data files
 ii  gdal-plugins:amd64                   3.10.3+dfsg-1                         amd64        Geospatial Data Abstraction Library - Plugins
-ii  git                                  1:2.47.3-0+deb13u1                    amd64        fast, scalable, distributed revision control system
+ii  git                                  1:2.53.0-1~bpo13+1                    amd64        fast, scalable, distributed revision control system
 ii  git-lfs                              3.6.1-1+deb13u1                       amd64        Git Large File Support
-ii  git-man                              1:2.47.3-0+deb13u1                    all          fast, scalable, distributed revision control system (manual pages)
+ii  git-man                              1:2.53.0-1~bpo13+1                    all          fast, scalable, distributed revision control system (manual pages)
 ii  glib-networking:amd64                2.80.1-1                              amd64        network-related giomodules for GLib
 ii  glib-networking-common               2.80.1-1                              all          network-related giomodules for GLib - data files
 ii  glib-networking-services             2.80.1-1                              amd64        network-related giomodules for GLib - D-Bus services
@@ -160,8 +160,8 @@ ii  gnupg                                2.4.7-21+deb13u1                      a
 ii  gnupg-l10n                           2.4.7-21+deb13u1                      all          GNU privacy guard - localization files
 ii  gnuplot-data                         6.0.2+dfsg1-1                         all          Command-line driven interactive plotting program. Data-files
 ii  gnuplot-nox                          6.0.2+dfsg1-1                         amd64        Command-line driven interactive plotting program. No-X package
-ii  google-chrome-stable                 158.0.8127.36-1                       amd64        The web browser from Google
-ii  google-cloud-cli                     594.0.1-0                             amd64        Utilities for the Google Cloud Platform
+ii  google-chrome-stable                 159.0.8154.58-1                       amd64        The web browser from Google
+ii  google-cloud-cli                     595.0.0-0                             amd64        Utilities for the Google Cloud Platform
 ii  gpg                                  2.4.7-21+deb13u1+b5                   amd64        GNU Privacy Guard -- minimalist public key operations
 ii  gpg-agent                            2.4.7-21+deb13u1+b5                   amd64        GNU privacy guard - cryptographic agent
 ii  gpgconf                              2.4.7-21+deb13u1+b5                   amd64        GNU privacy guard - core configuration utilities
@@ -223,33 +223,31 @@ ii  libaribb24-0t64:amd64                1:1.0.3-dmo6+b1                       a
 ii  libarmadillo14                       1:14.2.3+dfsg-1+b1                    amd64        streamlined C++ linear algebra library
 ii  libarpack2t64:amd64                  3.9.1-6                               amd64        Fortran77 subroutines to solve large scale eigenvalue problems
 ii  libasan8:amd64                       14.2.0-19                             amd64        AddressSanitizer -- a fast memory error detector
-ii  libasound2-data                      1.2.14-1+deb13u1                      all          Configuration files and profiles for ALSA drivers
-ii  libasound2t64:amd64                  1.2.14-1+deb13u1                      amd64        shared library for ALSA applications
+ii  libasound2-data                      1.2.16.1-1~bpo13+1                    all          Configuration files and profiles for ALSA drivers
+ii  libasound2t64:amd64                  1.2.16.1-1~bpo13+1                    amd64        shared library for ALSA applications
 ii  libass9:amd64                        2:0.17.4-dmo1+deb13u1                 amd64        library for SSA/ASS subtitles rendering
 ii  libassuan9:amd64                     3.0.2-2                               amd64        IPC library for the GnuPG components
 ii  libasyncns0:amd64                    0.8-6+b5                              amd64        Asynchronous name service query library
 ii  libatasmart4:amd64                   0.19-5+b2                             amd64        ATA S.M.A.R.T. reading and parsing library
-ii  libatk-bridge2.0-0t64:amd64          2.62.1-1~bpo13+1                      amd64        AT-SPI 2 toolkit bridge - shared library
-ii  libatk1.0-0t64:amd64                 2.62.1-1~bpo13+1                      amd64        ATK accessibility toolkit
+ii  libatk-bridge2.0-0t64:amd64          2.62.2-1~bpo13+1                      amd64        AT-SPI 2 toolkit bridge - shared library
+ii  libatk1.0-0t64:amd64                 2.62.2-1~bpo13+1                      amd64        ATK accessibility toolkit
 ii  libatkmm-1.6-1v5:amd64               2.28.4-1+b2                           amd64        C++ wrappers for ATK accessibility toolkit (shared libraries)
 ii  libatomic1:amd64                     14.2.0-19                             amd64        support library providing __atomic built-in functions
 ii  libatopology2t64:amd64               1.2.14-1+deb13u1                      amd64        shared library for handling ALSA topology definitions
-ii  libatspi2.0-0t64:amd64               2.62.1-1~bpo13+1                      amd64        Assistive Technology Service Provider Interface - shared library
+ii  libatspi2.0-0t64:amd64               2.62.2-1~bpo13+1                      amd64        Assistive Technology Service Provider Interface - shared library
 ii  libattr1:amd64                       1:2.5.2-3                             amd64        extended attribute handling - shared library
 ii  libaudit-common                      1:4.0.2-2+deb13u1                     all          Dynamic library for security auditing - common files
 ii  libaudit1:amd64                      1:4.0.2-2+deb13u1                     amd64        Dynamic library for security auditing
 ii  libavahi-client3:amd64               0.8-16                                amd64        Avahi client library
 ii  libavahi-common-data:amd64           0.8-16                                amd64        Avahi common data files
 ii  libavahi-common3:amd64               0.8-16                                amd64        Avahi common library
-ii  libavahi-glib1:amd64                 0.8-16                                amd64        Avahi GLib integration library
-ii  libavahi-ui-gtk3-0:amd64             0.8-16                                amd64        Avahi GTK+ User interface library for GTK3
 ii  libavc1394-0:amd64                   0.5.4-5+b2                            amd64        control IEEE 1394 audio/video devices
-ii  libavcodec61:amd64                   10:7.1.5-dmo1+deb13u1                 amd64        Library to encode decode multimedia streams - runtime files
-ii  libavdevice61:amd64                  10:7.1.5-dmo1+deb13u1                 amd64        FFmpeg library for handling input and output devices - runtime files
-ii  libavfilter10:amd64                  10:7.1.5-dmo1+deb13u1                 amd64        FFmpeg filter library
-ii  libavformat61:amd64                  10:7.1.5-dmo1+deb13u1                 amd64        FFmpeg file format library
+ii  libavcodec61:amd64                   10:7.1.6-dmo1+deb13u1                 amd64        Library to encode decode multimedia streams - runtime files
+ii  libavdevice61:amd64                  10:7.1.6-dmo1+deb13u1                 amd64        FFmpeg library for handling input and output devices - runtime files
+ii  libavfilter10:amd64                  10:7.1.6-dmo1+deb13u1                 amd64        FFmpeg filter library
+ii  libavformat61:amd64                  10:7.1.6-dmo1+deb13u1                 amd64        FFmpeg file format library
 ii  libavif16:amd64                      1.2.1-1.2                             amd64        Library for handling .avif files
-ii  libavutil59:amd64                    10:7.1.5-dmo1+deb13u1                 amd64        FFmpeg avutil library - runtime files
+ii  libavutil59:amd64                    10:7.1.6-dmo1+deb13u1                 amd64        FFmpeg avutil library - runtime files
 ii  libayatana-appindicator3-1           0.5.94-1                              amd64        Ayatana Application Indicators (GTK-3+ version)
 ii  libayatana-ido3-0.4-0:amd64          0.10.4-1                              amd64        Widgets and other objects used for Ayatana Indicators
 ii  libayatana-indicator3-7:amd64        0.9.4-1+b1                            amd64        panel indicator applet - shared library (GTK-3+ variant)
@@ -320,8 +318,9 @@ ii  libcryptsetup12:amd64                2:2.7.5-2                             a
 ii  libctf-nobfd0:amd64                  2.44-3                                amd64        Compact C Type Format library (runtime, no BFD dependency)
 ii  libctf0:amd64                        2.44-3                                amd64        Compact C Type Format library (runtime, BFD dependency)
 ii  libcups2t64:amd64                    2.4.10-3+deb13u2                      amd64        Common UNIX Printing System(tm) - Core library
-ii  libcurl3t64-gnutls:amd64             8.14.1-2+deb13u7                      amd64        easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii  libcurl4t64:amd64                    8.21.0-2~bpo13+1                      amd64        easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii  libcurl3t64-gnutls:amd64             8.23.0-2~bpo13+1                      amd64        transitional package for libcurl4-gnutls
+ii  libcurl4-gnutls:amd64                8.23.0-2~bpo13+1                      amd64        easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii  libcurl4t64:amd64                    8.23.0-2~bpo13+1                      amd64        easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii  libdatrie1:amd64                     0.2.13-3+b1                           amd64        Double-array trie library
 ii  libdav1d7:amd64                      1:1.5.1-dmo1                          amd64        fast and small AV1 video stream decoder (shared library)
 ii  libdavs2-16:amd64                    1.7-dmo1+b1                           amd64        Decoder of AVS2-P2/IEEE1857.4 video coding standard - runtime files
@@ -386,8 +385,6 @@ ii  libflite1:amd64                      2.2-7                                 a
 ii  libfluidsynth3:amd64                 2.4.4+dfsg-1+deb13u3                  amd64        Real-time MIDI software synthesizer (runtime library)
 ii  libfontconfig1:amd64                 2.15.0-2.3                            amd64        generic font configuration library - runtime
 ii  libfontenc1:amd64                    1:1.1.8-1+b2                          amd64        X11 font encoding library
-ii  libfreerdp-client3-3:amd64           3.15.0+dfsg-2.1+deb13u3               amd64        Free Remote Desktop Protocol library (client library)
-ii  libfreerdp3-3:amd64                  3.15.0+dfsg-2.1+deb13u3               amd64        Free Remote Desktop Protocol library (core library)
 ii  libfreetype6:amd64                   2.13.3+dfsg-1+deb13u2                 amd64        FreeType 2 font engine, shared library files
 ii  libfreexl1:amd64                     2.0.0-1+b3                            amd64        library for direct reading of Microsoft Excel spreadsheets
 ii  libfribidi0:amd64                    1.0.16-1                              amd64        Free Implementation of the Unicode BiDi algorithm
@@ -526,7 +523,7 @@ ii  liblapack3:amd64                     3.12.1-6                              a
 ii  liblastlog2-2:amd64                  2.41.5-0+deb13u1                      amd64        lastlog2 database shared library
 ii  liblcms2-2:amd64                     2.16-2+deb13u2                        amd64        Little CMS 2 color management library
 ii  libldap2:amd64                       2.6.10+dfsg-1                         amd64        OpenLDAP libraries
-ii  libldb2:amd64                        2:2.11.0+samba4.24.7+dfsg-1~bpo13+1   amd64        LDAP-like embedded database - shared library
+ii  libldb2:amd64                        2:2.11.0+samba4.25.2+dfsg-1~bpo13+1   amd64        LDAP-like embedded database - shared library
 ii  libleptonica6:amd64                  1.84.1-4                              amd64        image processing library
 ii  liblerc4:amd64                       4.0.0+ds-5                            amd64        Limited Error Raster Compression library
 ii  liblilv-0-0:amd64                    0.24.26-1                             amd64        library for simple use of LV2 plugins
@@ -657,7 +654,7 @@ ii  libpolkit-agent-1-0:amd64            126-2                                 a
 ii  libpolkit-gobject-1-0:amd64          126-2                                 amd64        polkit Authorization API
 ii  libpoppler147:amd64                  25.03.0-5+deb13u4                     amd64        PDF rendering library
 ii  libpopt0:amd64                       1.19+dfsg-2                           amd64        lib for parsing cmdline parameters
-ii  libpostproc58:amd64                  10:7.1.5-dmo1+deb13u1                 amd64        postproc shared libraries
+ii  libpostproc58:amd64                  10:7.1.6-dmo1+deb13u1                 amd64        postproc shared libraries
 ii  libpotrace0:amd64                    1.16-2+b2                             amd64        library for tracing bitmaps
 ii  libpq5:amd64                         17.12-0+deb13u1                       amd64        PostgreSQL C client library
 ii  libproc2-0:amd64                     2:4.0.4-9                             amd64        library for accessing process information from /proc
@@ -698,10 +695,9 @@ ii  libraw1394-11:amd64                  2.1.2-2+b2                            a
 ii  libraw23t64:amd64                    0.21.4-2+deb13u1                      amd64        raw image decoder library
 ii  libreadline8t64:amd64                8.2-6                                 amd64        GNU readline and history libraries, run-time libraries
 ii  librhash1:amd64                      1.4.5-1                               amd64        shared library for hash functions computing
-ii  librist4:amd64                       1:0.2.11-dmo1                         amd64        Reliable Internet Stream Transport - runtime files
+ii  librist4:amd64                       1:0.2.20-dmo0+deb13u1                 amd64        Reliable Internet Stream Transport - runtime files
 ii  librsvg2-2:amd64                     2.60.0+dfsg-1+deb13u1                 amd64        SAX-based renderer library for SVG files (runtime)
 ii  librsvg2-common:amd64                2.60.0+dfsg-1+deb13u1                 amd64        SAX-based renderer library for SVG files (extra runtime)
-ii  librtmp1:amd64                       2.4+20151223.gitfa8646d.1-2+b5        amd64        toolkit for RTMP streams (shared library)
 ii  librttopo1:amd64                     1.1.0-4                               amd64        Tuscany Region topology library
 ii  librubberband3:amd64                 1:4.0.0-dmo1                          amd64        audio time-stretching and pitch-shifting library
 ii  libsamplerate0:amd64                 0.2.2-4+b2                            amd64        Audio sample rate conversion library
@@ -730,7 +726,7 @@ ii  libslang2:amd64                      2.3.3-5+b2                            a
 ii  libslopy7.6:amd64                    7.6-5                                 amd64        queries for a selection from the user and prints the region to stdout
 ii  libsm6:amd64                         2:1.2.6-1                             amd64        X11 Session Management library
 ii  libsmartcols1:amd64                  2.41.5-0+deb13u1                      amd64        smart column output alignment library
-ii  libsmbclient0:amd64                  2:4.24.7+dfsg-1~bpo13+1               amd64        shared library for communication with SMB/CIFS servers
+ii  libsmbclient0:amd64                  2:4.25.2+dfsg-1~bpo13+1               amd64        shared library for communication with SMB/CIFS servers
 ii  libsnappy1v5:amd64                   1.2.2-1                               amd64        fast compression/decompression library
 ii  libsndfile1:amd64                    1.2.2-2+deb13u1                       amd64        Library for reading/writing audio files
 ii  libsocket++1:amd64                   1.12.13+git20131030.5d039ba-1+b2      amd64        lightweight convenience library to handle low level BSD sockets in C++ - libs
@@ -748,7 +744,6 @@ ii  libsqlite3-0:amd64                   3.46.1-7+deb13u2                      a
 ii  libsratom-0-0:amd64                  0.6.18-1                              amd64        library for serialising LV2 atoms to/from Turtle
 ii  libsrt1.5-gnutls:amd64               1.5.4-1+deb13u1                       amd64        Secure Reliable Transport UDP streaming library (GnuTLS flavour)
 ii  libss2:amd64                         1.47.2-3+b12                          amd64        command-line interface parsing library
-ii  libssh-4:amd64                       0.11.5-0+deb13u1                      amd64        tiny C SSH library (OpenSSL flavor)
 ii  libssh2-1t64:amd64                   1.11.1-1+deb13u2                      amd64        SSH2 client-side library
 ii  libssl3t64:amd64                     3.5.9-1~deb13u1                       amd64        Secure Sockets Layer toolkit - shared libraries
 ii  libstartup-notification0:amd64       0.12-8                                amd64        library for program launch feedback (shared library)
@@ -756,20 +751,20 @@ ii  libstdc++-14-dev:amd64               14.2.0-19                             a
 ii  libstdc++6:amd64                     14.2.0-19                             amd64        GNU Standard C++ Library v3
 ii  libsvtav1enc2:amd64                  2.3.0+dfsg-1                          amd64        Scalable Video Technology for AV1 (libsvtav1enc shared library)
 ii  libsvtav1enc3:amd64                  2:3.1.2-dmo0+deb13u1                  amd64        Scalable Video Technology for AV1 (libsvtav1enc shared library)
-ii  libswresample5:amd64                 10:7.1.5-dmo1+deb13u1                 amd64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
-ii  libswscale8:amd64                    10:7.1.5-dmo1+deb13u1                 amd64        FFmpeg library for image scaling and various conversions - runtime files
+ii  libswresample5:amd64                 10:7.1.6-dmo1+deb13u1                 amd64        FFmpeg library for audio resampling, rematrixing etc. - runtime files
+ii  libswscale8:amd64                    10:7.1.6-dmo1+deb13u1                 amd64        FFmpeg library for image scaling and various conversions - runtime files
 ii  libsystemd-shared:amd64              257.13-1~deb13u1                      amd64        systemd shared private library
 ii  libsystemd0:amd64                    257.13-1~deb13u1                      amd64        systemd utility library
 ii  libsz2:amd64                         1.1.3-1+b1                            amd64        Adaptive Entropy Coding library - SZIP
-ii  libtalloc2:amd64                     2:2.4.4+samba4.24.7+dfsg-1~bpo13+1    amd64        hierarchical pool based memory allocator
+ii  libtalloc2:amd64                     2:2.5.0+samba4.25.2+dfsg-1~bpo13+1    amd64        hierarchical pool based memory allocator
 ii  libtasn1-6:amd64                     4.20.0-2+deb13u1                      amd64        Manage ASN.1 structures (runtime)
 ii  libtbb12:amd64                       2022.1.0-1+deb13u1                    amd64        parallelism library for C++ - runtime files
 ii  libtbbbind-2-5:amd64                 2022.1.0-1+deb13u1                    amd64        parallelism library for C++ - runtime files
 ii  libtbbmalloc2:amd64                  2022.1.0-1+deb13u1                    amd64        parallelism helper library for C++ - runtime files
-ii  libtdb1:amd64                        2:1.4.15+samba4.24.7+dfsg-1~bpo13+1   amd64        Trivial Database - shared library
+ii  libtdb1:amd64                        2:1.4.15+samba4.25.2+dfsg-1~bpo13+1   amd64        Trivial Database - shared library
 ii  libteamdctl0:amd64                   1.31-1+b2                             amd64        library for communication with `teamd` process
 ii  libtesseract5:amd64                  5.5.0-1+b1                            amd64        Tesseract OCR library
-ii  libtevent0t64:amd64                  2:0.17.1+samba4.24.7+dfsg-1~bpo13+1   amd64        talloc-based event loop library - shared library
+ii  libtevent0t64:amd64                  2:0.17.4+samba4.25.2+dfsg-1~bpo13+1   amd64        talloc-based event loop library - shared library
 ii  libtext-charwidth-perl:amd64         0.04-11+b4                            amd64        get display widths of characters on the terminal
 ii  libtext-iconv-perl:amd64             1.7-8+b4                              amd64        module to convert between character sets in Perl
 ii  libtext-wrapi18n-perl                0.06-10                               all          internationalized substitute of Text::Wrap
@@ -826,12 +821,11 @@ ii  libwacom9:amd64                      2.14.0-1                              a
 ii  libwayland-client0:amd64             1.26.0-1~bpo13+1                      amd64        wayland compositor infrastructure - client library
 ii  libwayland-cursor0:amd64             1.23.1-3                              amd64        wayland compositor infrastructure - cursor library
 ii  libwayland-egl1:amd64                1.23.1-3                              amd64        wayland compositor infrastructure - EGL library
-ii  libwbclient0:amd64                   2:4.24.7+dfsg-1~bpo13+1               amd64        Samba winbind client library
+ii  libwbclient0:amd64                   2:4.25.2+dfsg-1~bpo13+1               amd64        Samba winbind client library
 ii  libwebp7:amd64                       1.5.0-0.1                             amd64        Lossy compression of digital photographic images (shared library)
 ii  libwebpdemux2:amd64                  1.5.0-0.1                             amd64        Lossy compression of digital photographic images (libwebpdemux library)
 ii  libwebpmux3:amd64                    1.5.0-0.1                             amd64        Lossy compression of digital photographic images (libwebpmux library)
 ii  libwebrtc-audio-processing-1-3:amd64 1.3-3+b1                              amd64        WebRTC Audio Processing library
-ii  libwinpr3-3:amd64                    3.15.0+dfsg-2.1+deb13u3               amd64        Windows Portable Runtime library
 ii  libwmflite-0.2-7:amd64               0.2.13-1.1+b3                         amd64        Windows metafile conversion lite library
 ii  libwrap0:amd64                       7.6.q-36                              amd64        Wietse Venema's TCP wrappers library
 ii  libwtmpdb0:amd64                     0.73.0-3+deb13u1                      amd64        wtmp database shared library
@@ -954,7 +948,7 @@ ii  mawk                                 1.3.4.20250131-1                      a
 ii  media-types                          13.0.0                                all          List of standard media types and their usual file extension
 ii  menu                                 2.1.51                                amd64        generates programs menu for all menu-aware applications
 ii  mesa-libgallium:amd64                26.1.6-1~bpo13+1                      amd64        shared infrastructure for Mesa drivers
-ii  microsoft-edge-stable                158.0.4370.33-1                       amd64        The web browser from Microsoft
+ii  microsoft-edge-stable                158.0.4370.61-1                       amd64        The web browser from Microsoft
 ii  module-assistant                     0.11.14                               all          tool to make module package creation easier
 ii  mount                                2.41.5-0+deb13u1                      amd64        tools for mounting and manipulating filesystems
 ii  mpv                                  1:0.40.0-dmo2+deb13u1                 amd64        Free and open-source general-purpose video player
@@ -975,17 +969,18 @@ ii  nginx-common                         1.26.3-3+deb13u10                     a
 ii  ngrok                                3.39.13                               amd64        ngrok secure tunnel agent
 ii  nmap                                 7.98+dfsg-1~bpo13+1                   amd64        The Network Mapper
 ii  nmap-common                          7.98+dfsg-1~bpo13+1                   all          Architecture independent files for nmap
-ii  nodejs                               22.23.5-1nodesource1                  amd64        Node.js event-based server-side javascript engine
+ii  nodejs                               22.24.0-1nodesource1                  amd64        Node.js event-based server-side javascript engine
 ii  ntfs-3g                              1:2022.10.3-5+deb13u3                 amd64        read/write NTFS driver for FUSE
 ii  numlockx                             1.2-10                                amd64        enable NumLock in X11 sessions
-ii  ocl-icd-libopencl1:amd64             2.3.3-1                               amd64        Generic OpenCL ICD Loader
+ii  ocl-icd-libopencl1:amd64             2.3.4-1~bpo13+2                       amd64        Generic OpenCL ICD Loader
 ii  open-vm-tools                        2:13.0.5-1~bpo13+1                    amd64        Open VMware Tools for virtual machines hosted on VMware (CLI)
 ii  open-vm-tools-desktop                2:13.0.5-1~bpo13+1                    amd64        Open VMware Tools for virtual machines hosted on VMware (GUI)
 ii  openjdk-21-jre:amd64                 21.0.13+9-1~deb13u2                   amd64        OpenJDK Java runtime, using Hotspot JIT
 ii  openjdk-21-jre-headless:amd64        21.0.13+9-1~deb13u2                   amd64        OpenJDK Java runtime, using Hotspot JIT (headless)
-ii  openssh-client                       1:10.3p1-1~bpo13+1                    amd64        secure shell (SSH) client, for secure access to remote machines
-ii  openssh-server                       1:10.3p1-1~bpo13+1                    amd64        secure shell (SSH) server, for secure access from remote machines
-ii  openssh-sftp-server                  1:10.3p1-1~bpo13+1                    amd64        secure shell (SSH) sftp server module, for SFTP access from remote machines
+ii  openssh-client                       1:10.6p2-1~bpo13+1                    amd64        secure shell (SSH) client, for secure access to remote machines
+ii  openssh-common                       1:10.6p2-1~bpo13+1                    amd64        common files for OpenSSH
+ii  openssh-server                       1:10.6p2-1~bpo13+1                    amd64        secure shell (SSH) server, for secure access from remote machines
+ii  openssh-sftp-server                  1:10.6p2-1~bpo13+1                    amd64        secure shell (SSH) sftp server module, for SFTP access from remote machines
 ii  openssl                              3.5.9-1~deb13u1                       amd64        Secure Sockets Layer toolkit - cryptographic utility
 ii  openssl-provider-legacy              3.5.9-1~deb13u1                       amd64        Secure Sockets Layer toolkit - cryptographic utility
 ii  openttd                              14.1-1+b1                             amd64        reimplementation of Transport Tycoon Deluxe with enhancements
@@ -1047,8 +1042,6 @@ ii  python3-jinja2                       3.1.6-1                               a
 ii  python3-markupsafe                   2.1.5-1+b3                            amd64        HTML/XHTML/XML string library
 ii  python3-minimal                      3.13.5-1                              amd64        minimal subset of the Python language (default python3 version)
 ii  python3-netaddr                      1.3.0-1                               all          manipulation of various common network address notations (Python 3)
-ii  python3-numpy                        1:2.2.4+ds-1                          amd64        Python library for numerical computations (Python 3)
-ii  python3-numpy-dev:amd64              1:2.2.4+ds-1                          amd64        Python library for numerical computations (Python 3 headers)
 ii  python3-packaging                    25.0-1                                all          core utilities for python3 packages
 ii  python3-pip                          25.1.1+dfsg-1                         all          Python package installer
 ii  python3-pip-whl                      25.1.1+dfsg-1                         all          Python package installer (pip wheel)
@@ -1066,18 +1059,15 @@ ii  python3.13-venv                      3.13.5-2+deb13u5                      a
 ii  qt6-svg-plugins:amd64                6.8.2-3                               amd64        Qt 6 SVG library plugins
 ii  rar                                  2:7.11-1                              amd64        Archiver for .rar files
 ii  readline-common                      8.2-6                                 all          GNU readline and history libraries, common files
-ii  remmina                              1.4.39+dfsg-1+deb13u1                 amd64        GTK+ Remote Desktop Client
-ii  remmina-common                       1.4.39+dfsg-1+deb13u1                 all          Common files for Remmina
-ii  remmina-plugin-rdp:amd64             1.4.39+dfsg-1+deb13u1                 amd64        RDP plugin for Remmina
 ii  rename                               2.02-1                                all          Perl extension for renaming multiple files
 ii  rpcbind                              1.2.7-1                               amd64        converts RPC program numbers into universal addresses
 ii  rpcsvc-proto                         1.4.3-1                               amd64        RPC protocol compiler and definitions
 ii  rsync                                3.5.0+ds1-0+deb13u2                   amd64        fast, versatile, remote (and local) file-copying tool
 ii  runit-helper                         2.16.4                                all          dh-runit implementation detail
-ii  samba                                2:4.24.7+dfsg-1~bpo13+1               amd64        SMB/CIFS file, print, and login server for Unix
-ii  samba-common                         2:4.24.7+dfsg-1~bpo13+1               all          common files used by both the Samba server and client
-ii  samba-common-bin                     2:4.24.7+dfsg-1~bpo13+1               amd64        Samba common files used by both the server and the client
-ii  samba-libs:amd64                     2:4.24.7+dfsg-1~bpo13+1               amd64        Samba core libraries
+ii  samba                                2:4.25.2+dfsg-1~bpo13+1               amd64        SMB/CIFS file, print, and login server for Unix
+ii  samba-common                         2:4.25.2+dfsg-1~bpo13+1               all          common files used by both the Samba server and client
+ii  samba-common-bin                     2:4.25.2+dfsg-1~bpo13+1               amd64        Samba common files used by both the server and the client
+ii  samba-libs:amd64                     2:4.25.2+dfsg-1~bpo13+1               amd64        Samba core libraries
 ii  scite                                5.5.6-1                               amd64        Lightweight GTK-based programming editor
 ii  sed                                  4.9-2+deb13u1                         amd64        GNU stream editor for filtering/transforming text
 ii  sensible-utils                       0.0.25                                all          Utilities for sensible alternative selection
@@ -1086,7 +1076,7 @@ ii  simplescreenrecorder                 0.4.4-6                               a
 ii  simplescreenrecorder-lib:amd64       0.4.4-6                               amd64        feature-rich screen recorder that supports X11 and OpenGL - GLInject library
 ii  slop                                 7.6-5                                 amd64        queries for a selection from the user and prints the region to stdout
 ii  smartmontools                        7.5-2~bpo13+1                         amd64        control and monitor storage systems using S.M.A.R.T.
-ii  smbclient                            2:4.24.7+dfsg-1~bpo13+1               amd64        command-line SMB/CIFS clients for Unix
+ii  smbclient                            2:4.25.2+dfsg-1~bpo13+1               amd64        command-line SMB/CIFS clients for Unix
 ii  socat                                1.8.0.3-1+deb13u1                     amd64        multipurpose relay for bidirectional data transfer
 ii  sound-theme-freedesktop              0.8-6~deb13u1                         all          freedesktop.org sound theme
 ii  sqlite3                              3.46.1-7+deb13u2                      amd64        Command line interface for SQLite 3
@@ -1143,7 +1133,7 @@ ii  xfonts-utils                         1:7.7+7                               a
 ii  xinit                                1.4.2-1                               amd64        X server initialisation tool
 ii  xkb-data                             2.42-1                                all          X Keyboard Extension (XKB) configuration data
 ii  xorriso                              1.5.6-1.2+b1                          amd64        command line ISO-9660 and Rock Ridge manipulation tool
-ii  xrdp                                 0.10.6.1-2~bpo13+1                    amd64        Remote Desktop Protocol (RDP) server
+ii  xrdp                                 0.10.7-1~bpo13+1                      amd64        Remote Desktop Protocol (RDP) server
 ii  xserver-common                       2:21.1.16-1.3+deb13u4                 all          common files used by various X servers
 ii  xserver-xorg                         1:7.7+24+deb13u1                      amd64        X.Org X server
 ii  xserver-xorg-core                    2:21.1.16-1.3+deb13u4                 amd64        Xorg X server - core server
