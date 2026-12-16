@@ -14,11 +14,19 @@
   * Install de/compressor: p7zip.
   * Install de/compressor: zpaq.
   * Add universal extractor: extract.sh.
+<<<<<<< Updated upstream
   * Disk size = 1146384K. Space Used = 13588K. Runtime = 00:00:00:02.
   * The following NEW packages will be installed:
   ```bash
 ⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_15.00.04 ============
 💲 ./cld--shlog-pkg-installed-extract.sh /media/master/github/cust-live-deb/logs/inst-min-con-compressors.sh.log 7zip bzip2
+=======
+  * Disk size = 1048464K. Space Used = 13588K. Runtime = 00:00:00:04.
+  * The following NEW packages will be installed:
+  ```bash
+⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-11-24_19.57.31 ============
+💲 ./cld--shlog-pkg-installed-extract.sh /media/master-02/github/cust-live-deb/logs/inst-min-con-compressors.sh.log 7zip bzip2
+>>>>>>> Stashed changes
 p7zip-full rar unrar unzip zip
 zpaq @@@@@@@@@@EEEE cld--shlog-pkg-installed-extract.sh 👍 EEEE@@@@@@@@@@
   ```

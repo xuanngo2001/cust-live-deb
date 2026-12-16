@@ -16,9 +16,15 @@ Hit:10 http://localhost/aptly-repo/master_trixie-non-free-firmware trixie InRele
 Hit:11 http://localhost/aptly-repo/master_trixie-non-free trixie InRelease
 Hit:12 http://localhost/aptly-repo/master_virtualbox-contrib trixie InRelease
 Hit:13 https://download.docker.com/linux/debian trixie InRelease
+<<<<<<< Updated upstream
 Hit:14 https://dl.google.com/linux/chrome-stable/deb stable InRelease
 Hit:15 https://packages.microsoft.com/repos/edge stable InRelease
 Hit:16 https://deb.nodesource.com/node_22.x nodistro InRelease
+=======
+Hit:14 https://deb.nodesource.com/node_22.x nodistro InRelease
+Hit:15 https://dl.google.com/linux/chrome-stable/deb stable InRelease
+Hit:16 https://packages.microsoft.com/repos/edge stable InRelease
+>>>>>>> Stashed changes
 Hit:17 https://ngrok-agent.s3.amazonaws.com bookworm InRelease
 Hit:18 https://packages.cloud.google.com/apt cloud-sdk InRelease
 Reading package lists...
@@ -37,6 +43,7 @@ Calculating upgrade...
 The following packages will be upgraded:
   dhcpcd-base microsoft-edge-stable
 2 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+<<<<<<< Updated upstream
 1 not fully installed or removed.
 Need to get 207 MB of archives.
 After this operation, 70.1 MB of additional disk space will be used.
@@ -67,10 +74,25 @@ Consult /var/lib/dkms/zfs/2.3.9/build/make.log for more information.
 dpkg: error processing package zfs-dkms (--configure):
  installed zfs-dkms package post-installation script subprocess returned error exit status 1
 Setting up dhcpcd-base (1:10.5.3-2~bpo13+1) ...
+=======
+Need to get 206 MB of archives.
+After this operation, 68.7 MB of additional disk space will be used.
+Get:1 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 dhcpcd-base amd64 1:10.5.2-6~bpo13+1 [211 kB]
+Get:2 https://packages.microsoft.com/repos/edge stable/main amd64 microsoft-edge-stable amd64 158.0.4370.33-1 [206 MB]
+Fetched 206 MB in 2min 52s (1,200 kB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 156713 files and directories currently installed.)
+Preparing to unpack .../microsoft-edge-stable_158.0.4370.33-1_amd64.deb ...
+Unpacking microsoft-edge-stable (158.0.4370.33-1) over (146.0.3856.62-1) ...
+Preparing to unpack .../dhcpcd-base_1%3a10.5.2-6~bpo13+1_amd64.deb ...
+Unpacking dhcpcd-base (1:10.5.2-6~bpo13+1) over (1:10.1.0-11+deb13u5) ...
+Setting up microsoft-edge-stable (158.0.4370.33-1) ...
+Setting up dhcpcd-base (1:10.5.2-6~bpo13+1) ...
+>>>>>>> Stashed changes
 Installing new version of config file /etc/dhcpcd.conf ...
 Creating group '_dhcpcd' with GID 985.
 Creating user '_dhcpcd' (DHCP Client Daemon) with UID 985 and GID 985.
 Processing triggers for desktop-file-utils (0.28-1) ...
+<<<<<<< Updated upstream
 Processing triggers for initramfs-tools (0.148.4) ...
 update-initramfs: Generating /boot/initrd.img-7.3.4+deb13-amd64
 W: No zstd in /usr/bin:/sbin:/bin, using gzip
@@ -79,3 +101,7 @@ Errors were encountered while processing:
  zfs-dkms
 E: Sub-process /usr/bin/dpkg returned an error code (1)
 CLDS: * Disk size = 8617760K. Space Used = 268604K. Runtime = 00:00:00:29.
+=======
+CLDS: * Install security updates at the ends.
+CLDS: * Disk size = 8438236K. Space Used = 266852K. Runtime = 00:00:03:03.
+>>>>>>> Stashed changes

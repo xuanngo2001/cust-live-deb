@@ -33,9 +33,15 @@ The following NEW packages will be installed:
 Need to get 1,200 B of archives.
 After this operation, 10.2 kB of additional disk space will be used.
 Get:1 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 linux-headers-amd64 amd64 7.3.4-1~bpo13+1 [1,200 B]
+<<<<<<< Updated upstream
 Fetched 1,200 B in 0s (0 B/s)
 Selecting previously unselected package linux-headers-amd64.
 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 155623 files and directories currently installed.)
+=======
+Fetched 1,200 B in 0s (13.6 kB/s)
+Selecting previously unselected package linux-headers-amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 156660 files and directories currently installed.)
+>>>>>>> Stashed changes
 Preparing to unpack .../linux-headers-amd64_7.3.4-1~bpo13+1_amd64.deb ...
 Unpacking linux-headers-amd64 (7.3.4-1~bpo13+1) ...
 Setting up linux-headers-amd64 (7.3.4-1~bpo13+1) ...
@@ -60,6 +66,7 @@ The following NEW packages will be installed:
 Need to get 87.0 kB of archives.
 After this operation, 400 kB of additional disk space will be used.
 Get:1 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 module-assistant all 0.11.14 [87.0 kB]
+<<<<<<< Updated upstream
 Fetched 87.0 kB in 0s (8,353 kB/s)
 Selecting previously unselected package module-assistant.
 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 155624 files and directories currently installed.)
@@ -68,6 +75,22 @@ Unpacking module-assistant (0.11.14) ...
 Setting up module-assistant (0.11.14) ...
 Getting source for kernel version: 7.3.4+deb13-amd64
 Kernel headers available in /lib/modules/7.3.4+deb13-amd64/build
+=======
+Fetched 87.0 kB in 0s (771 kB/s)
+Selecting previously unselected package module-assistant.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 156661 files and directories currently installed.)
+Preparing to unpack .../module-assistant_0.11.14_all.deb ...
+Unpacking module-assistant (0.11.14) ...
+Setting up module-assistant (0.11.14) ...
+Getting source for kernel version: 6.12.107+deb13-amd64
+apt-get -y install linux-headers-6.12.107+deb13-amd64 
+Reading package lists...
+Building dependency tree...
+Reading state information...
+E: Unable to locate package linux-headers-6.12.107+deb13-amd64
+E: Couldn't find any package by glob 'linux-headers-6.12.107+deb13-amd64'
+E: Couldn't find any package by regex 'linux-headers-6.12.107+deb13-amd64'
+>>>>>>> Stashed changes
 Creating symlink...
 apt-get -y install build-essential 
 Reading package lists...
@@ -77,6 +100,7 @@ build-essential is already the newest version (12.12).
 0 upgraded, 0 newly installed, 0 to remove and 2 not upgraded.
 
 Done!
+<<<<<<< Updated upstream
 info: Trying to set 'zfs-dkms/note-incompatible-licenses' [note] to ''
 info: Loading answer for 'zfs-dkms/note-incompatible-licenses'
 info: Trying to set 'zfs-dkms/stop-build-for-32bit-kernel' [boolean] to 'true'
@@ -133,3 +157,6 @@ Errors were encountered while processing:
  zfs-dkms
 E: Sub-process /usr/bin/dpkg returned an error code (1)
 CLDS: * Disk size = 8349156K. Space Used = 53136K. Runtime = 00:00:00:17.
+=======
+CLDS: * Disk size = 8171384K. Space Used = 8852K. Runtime = 00:00:00:03.
+>>>>>>> Stashed changes

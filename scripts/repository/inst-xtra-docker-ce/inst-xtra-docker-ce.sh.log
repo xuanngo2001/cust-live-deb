@@ -31,6 +31,7 @@ Hit:9 http://localhost/aptly-repo/master_trixie-contrib trixie InRelease
 Hit:10 http://localhost/aptly-repo/master_trixie-non-free-firmware trixie InRelease
 Hit:11 http://localhost/aptly-repo/master_trixie-non-free trixie InRelease
 Hit:12 http://localhost/aptly-repo/master_virtualbox-contrib trixie InRelease
+<<<<<<< Updated upstream
 Get:13 https://packages.microsoft.com/repos/edge stable InRelease [3,590 B]
 Get:14 https://packages.microsoft.com/repos/edge stable/main amd64 Packages [67.3 kB]
 Get:15 https://dl.google.com/linux/chrome-stable/deb stable InRelease [2,548 B]
@@ -38,6 +39,15 @@ Get:16 https://dl.google.com/linux/chrome-stable/deb stable/main amd64 Packages 
 Hit:17 https://ngrok-agent.s3.amazonaws.com bookworm InRelease
 Hit:18 https://packages.cloud.google.com/apt cloud-sdk InRelease
 Fetched 74.8 kB in 1s (103 kB/s)
+=======
+Get:13 https://dl.google.com/linux/chrome-stable/deb stable InRelease [2,548 B]
+Get:14 https://packages.microsoft.com/repos/edge stable InRelease [3,590 B]
+Get:15 https://dl.google.com/linux/chrome-stable/deb stable/main amd64 Packages [1,405 B]
+Get:16 https://packages.microsoft.com/repos/edge stable/main amd64 Packages [65.4 kB]
+Hit:17 https://ngrok-agent.s3.amazonaws.com bookworm InRelease
+Hit:18 https://packages.cloud.google.com/apt cloud-sdk InRelease
+Fetched 73.0 kB in 1s (110 kB/s)
+>>>>>>> Stashed changes
 Reading package lists...
 W: Target Packages (main/binary-amd64/Packages) is configured multiple times in /etc/apt/sources.list:1 and /etc/apt/sources.list:10
 W: Target Packages (main/binary-all/Packages) is configured multiple times in /etc/apt/sources.list:1 and /etc/apt/sources.list:10
@@ -52,7 +62,11 @@ Building dependency tree...
 Reading state information...
 ca-certificates is already the newest version (20250419+deb13u1).
 ca-certificates set to manually installed.
+<<<<<<< Updated upstream
 curl is already the newest version (8.23.0-2~bpo13+1).
+=======
+curl is already the newest version (8.21.0-2~bpo13+1).
+>>>>>>> Stashed changes
 0 upgraded, 0 newly installed, 0 to remove and 3 not upgraded.
 Hit:1 http://localhost/aptly-repo/master_trixie-main trixie InRelease
 Hit:2 http://localhost/aptly-repo/master_aptly-main squeeze InRelease
@@ -68,11 +82,19 @@ Hit:11 http://localhost/aptly-repo/master_trixie-non-free trixie InRelease
 Hit:12 http://localhost/aptly-repo/master_virtualbox-contrib trixie InRelease
 Hit:13 https://packages.microsoft.com/repos/edge stable InRelease
 Get:14 https://download.docker.com/linux/debian trixie InRelease [32.5 kB]
+<<<<<<< Updated upstream
 Get:15 https://download.docker.com/linux/debian trixie/stable amd64 Packages [55.3 kB]
 Hit:16 https://dl.google.com/linux/chrome-stable/deb stable InRelease
 Hit:17 https://ngrok-agent.s3.amazonaws.com bookworm InRelease
 Hit:18 https://packages.cloud.google.com/apt cloud-sdk InRelease
 Fetched 87.8 kB in 1s (149 kB/s)
+=======
+Get:15 https://download.docker.com/linux/debian trixie/stable amd64 Packages [54.6 kB]
+Hit:16 https://dl.google.com/linux/chrome-stable/deb stable InRelease
+Hit:17 https://packages.cloud.google.com/apt cloud-sdk InRelease
+Hit:18 https://ngrok-agent.s3.amazonaws.com bookworm InRelease
+Fetched 87.1 kB in 1s (127 kB/s)
+>>>>>>> Stashed changes
 Reading package lists...
 W: Target Packages (main/binary-amd64/Packages) is configured multiple times in /etc/apt/sources.list:1 and /etc/apt/sources.list:10
 W: Target Packages (main/binary-all/Packages) is configured multiple times in /etc/apt/sources.list:1 and /etc/apt/sources.list:10
@@ -98,7 +120,11 @@ The following NEW packages will be installed:
 0 upgraded, 10 newly installed, 0 to remove and 3 not upgraded.
 Need to get 83.9 MB of archives.
 After this operation, 355 MB of additional disk space will be used.
+<<<<<<< Updated upstream
 Get:1 http://localhost/aptly-repo/master_docker-stable trixie/stable amd64 containerd.io amd64 2.4.3-1~debian.13~trixie [23.3 MB]
+=======
+Get:1 http://localhost/aptly-repo/master_docker-stable trixie/stable amd64 containerd.io amd64 2.4.2-4~debian.13~trixie [23.3 MB]
+>>>>>>> Stashed changes
 Get:2 http://localhost/aptly-repo/master_docker-stable trixie/stable amd64 docker-ce-cli amd64 5:29.10.1-1~debian.13~trixie [8,614 kB]
 Get:3 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libip4tc2 amd64 1.8.11-2 [20.0 kB]
 Get:4 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libip6tc2 amd64 1.8.11-2 [20.3 kB]
@@ -107,8 +133,13 @@ Get:6 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libnetfil
 Get:7 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 iptables amd64 1.8.11-2 [361 kB]
 Get:8 http://localhost/aptly-repo/master_docker-stable trixie/stable amd64 docker-ce amd64 5:29.10.1-1~debian.13~trixie [25.0 MB]
 Get:9 http://localhost/aptly-repo/master_docker-stable trixie/stable amd64 docker-buildx-plugin amd64 0.39.1-1~debian.13~trixie [18.0 MB]
+<<<<<<< Updated upstream
 Get:10 http://localhost/aptly-repo/master_docker-stable trixie/stable amd64 docker-compose-plugin amd64 5.8.1-1~debian.13~trixie [8,497 kB]
 Fetched 83.9 MB in 0s (190 MB/s)
+=======
+Get:10 http://localhost/aptly-repo/master_docker-stable trixie/stable amd64 docker-compose-plugin amd64 5.8.0-1~debian.13~trixie [8,572 kB]
+Fetched 83.9 MB in 1s (146 MB/s)
+>>>>>>> Stashed changes
 Selecting previously unselected package containerd.io.
 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 128424 files and directories currently installed.)
 Preparing to unpack .../0-containerd.io_2.4.3-1~debian.13~trixie_amd64.deb ...
@@ -145,7 +176,11 @@ Setting up libip6tc2:amd64 (1.8.11-2) ...
 Setting up docker-buildx-plugin (0.39.1-1~debian.13~trixie) ...
 Setting up containerd.io (2.4.3-1~debian.13~trixie) ...
 Created symlink '/etc/systemd/system/multi-user.target.wants/containerd.service' → '/usr/lib/systemd/system/containerd.service'.
+<<<<<<< Updated upstream
 Setting up docker-compose-plugin (5.8.1-1~debian.13~trixie) ...
+=======
+Setting up docker-compose-plugin (5.8.0-1~debian.13~trixie) ...
+>>>>>>> Stashed changes
 Setting up docker-ce-cli (5:29.10.1-1~debian.13~trixie) ...
 Setting up libnfnetlink0:amd64 (1.0.2-3) ...
 Setting up libnetfilter-conntrack3:amd64 (1.1.0-1) ...
@@ -163,4 +198,8 @@ Created symlink '/etc/systemd/system/multi-user.target.wants/docker.service' →
 Created symlink '/etc/systemd/system/sockets.target.wants/docker.socket' → '/usr/lib/systemd/system/docker.socket'.
 Processing triggers for libc-bin (2.41-12+deb13u5) ...
 CLDS: * Install docker-ce: https://docs.docker.com/engine/install/debian
+<<<<<<< Updated upstream
 CLDS: * Disk size = 8917316K. Space Used = 432528K. Runtime = 00:00:00:08.
+=======
+CLDS: * Disk size = 8775796K. Space Used = 433048K. Runtime = 00:00:00:08.
+>>>>>>> Stashed changes

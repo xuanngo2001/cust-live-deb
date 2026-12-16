@@ -13,8 +13,13 @@ The following NEW packages will be installed:
   libmp3lame0 libopenh264-8 libopus0 libx264-164 libxfixes3 libxrandr2
   ssl-cert xrdp
 0 upgraded, 8 newly installed, 0 to remove and 2 not upgraded.
+<<<<<<< Updated upstream
 Need to get 4,891 kB of archives.
 After this operation, 12.3 MB of additional disk space will be used.
+=======
+Need to get 4,878 kB of archives.
+After this operation, 12.2 MB of additional disk space will be used.
+>>>>>>> Stashed changes
 Get:1 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 ssl-cert all 1.1.3 [16.8 kB]
 Get:2 http://localhost/aptly-repo/master_deb-multimedia-main trixie/main amd64 libmp3lame0 amd64 1:3.100-dmo3 [361 kB]
 Get:3 http://localhost/aptly-repo/master_deb-multimedia-main trixie/main amd64 libopenh264-8 amd64 1:2.6.0-dmo1 [391 kB]
@@ -24,7 +29,11 @@ Get:6 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libxfixes
 Get:7 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libxrandr2 amd64 2:1.5.4-1+b3 [36.3 kB]
 Get:8 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 xrdp amd64 0.10.7-1~bpo13+1 [656 kB]
 Preconfiguring packages ...
+<<<<<<< Updated upstream
 Fetched 4,891 kB in 0s (121 MB/s)
+=======
+Fetched 4,878 kB in 0s (58.2 MB/s)
+>>>>>>> Stashed changes
 Selecting previously unselected package ssl-cert.
 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 105323 files and directories currently installed.)
 Preparing to unpack .../0-ssl-cert_1.1.3_all.deb ...
@@ -52,7 +61,7 @@ Preparing to unpack .../7-xrdp_0.10.7-1~bpo13+1_amd64.deb ...
 Unpacking xrdp (0.10.7-1~bpo13+1) ...
 Setting up libx264-164:amd64 (2:0.164.3108+git31e19f9-2+b1) ...
 Setting up ssl-cert (1.1.3) ...
-hostname: Temporary failure in name resolution
+hostname: No address associated with hostname
 make-ssl-cert: Could not get FQDN, using 'work'.
 make-ssl-cert: You may want to fix your /etc/hosts and/or DNS setup and run
 make-ssl-cert: 'make-ssl-cert generate-default-snakeoil --force-overwrite'
@@ -76,4 +85,8 @@ Created symlink '/etc/systemd/system/multi-user.target.wants/xrdp-sesman.service
 Created symlink '/etc/systemd/system/multi-user.target.wants/xrdp.service' → '/usr/lib/systemd/system/xrdp.service'.
 Processing triggers for libc-bin (2.41-12+deb13u5) ...
 CLDS: * Install xrdp.
+<<<<<<< Updated upstream
 CLDS: * Disk size = 4986312K. Space Used = 17276K. Runtime = 00:00:00:03.
+=======
+CLDS: * Disk size = 4855160K. Space Used = 17196K. Runtime = 00:00:00:03.
+>>>>>>> Stashed changes
