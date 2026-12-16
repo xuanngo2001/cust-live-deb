@@ -63,6 +63,11 @@
 # Exclude directory pattern.
     find . ! -path "./zinst-*" -type f -name "*-help.txt"
     
+    # Find and exclude and xargs
+    find -L "$target_dir"  -type d -print0 \
+        | grep -zvE '/(\.git|node_modules|dist|\.next)$' \
+        | xargs -0 -r -I {} find-replace.sh "$to_find" "$to_replace" sh "{}"
+
 # Find file touched by git merge.
     find . -type f -name "*.sh" -exec grep "<<<<<<< HEAD" {} \; -exec echo "   {}" \;    
 
