@@ -5,7 +5,7 @@
   * To update Adobe Flash Player: update-flashplugin-nonfree --install.
   * To test Adobe Flash Player: http://www.adobe.com/software/flash/about/.
   * Supported browsers by flashplugin-nonfree: https://wiki.debian.org/FlashPlayer.
-  * Disk size = 6040488K. Space Used = 385032K. Runtime = 00:00:00:07.
+  * Disk size = 5997552K. Space Used = 385032K. Runtime = 00:00:00:07.
   * The following NEW packages will be installed:
   ```bash
 firefox-esr libevent-2.1-7t64 libvpx9

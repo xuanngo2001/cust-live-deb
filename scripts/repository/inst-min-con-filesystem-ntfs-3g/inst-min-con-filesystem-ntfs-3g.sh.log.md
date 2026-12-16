@@ -1,7 +1,7 @@
 * >>>>>>>>> Running inst-min-con-filesystem-ntfs-3g.sh ...
   * After this operation, 2,030 kB of additional disk space will be used.
   * Install support for NTFS: ntfs-3g.
-  * Disk size = 1060412K. Space Used = 3056K. Runtime = 00:00:00:21.
+  * Disk size = 1028520K. Space Used = 3056K. Runtime = 00:00:00:10.
   * The following NEW packages will be installed:
   ```bash
 fuse3 libntfs-3g89t64 ntfs-3g

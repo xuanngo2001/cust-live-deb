@@ -1,3 +1,3 @@
 * >>>>>>>>> Running inst-std-help-manuals-html.sh ...
   * Add user & developer manuals(html) in Help menu.
-  * Disk size = 5655456K. Space Used = 88K. Runtime = 00:00:00:02.
+  * Disk size = 5612520K. Space Used = 88K. Runtime = 00:00:00:01.

@@ -1,2 +1,2 @@
 * >>>>>>>>> Running inst-min-con-auto-log-root.sh ...
-  * Disk size = 1031952K. Space Used = 16K. Runtime = 00:00:00:00.
+  * Disk size = 1000064K. Space Used = 16K. Runtime = 00:00:00:00.

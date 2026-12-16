@@ -1,3 +1,3 @@
 * >>>>>>>>> Running inst-xtra-web-dev-npm.sh ...
   * Install npm.
-  * Disk size = 9657768K. Space Used = 34588K. Runtime = 00:00:00:22.
+  * Disk size = 9620744K. Space Used = 34588K. Runtime = 00:00:00:11.

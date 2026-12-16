@@ -1,2 +1,2 @@
 * >>>>>>>>> Running inst-min-con-00-apt-custom-repository.sh ...
-  * Disk size = 603440K. Space Used = 6644K. Runtime = 00:00:00:00.
+  * Disk size = 603360K. Space Used = 6640K. Runtime = 00:00:00:00.

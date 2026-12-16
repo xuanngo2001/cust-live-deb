@@ -4,7 +4,7 @@
   * Add conky config file: .
   * Set conky to run on JWM startup.
   * Add on the fly settings to Conky.
-  * Disk size = 7738380K. Space Used = 2644K. Runtime = 00:00:00:01.
+  * Disk size = 7692092K. Space Used = 2640K. Runtime = 00:00:00:03.
   * The following NEW packages will be installed:
   ```bash
 conky-std libiw30t64

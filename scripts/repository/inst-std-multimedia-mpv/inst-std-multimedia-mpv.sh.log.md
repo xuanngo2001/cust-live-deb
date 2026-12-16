@@ -1,9 +1,9 @@
 * >>>>>>>>> Running inst-std-multimedia-mpv.sh ...
-  * After this operation, 160 MB of additional disk space will be used.
+  * After this operation, 161 MB of additional disk space will be used.
   * Install Media Player: mpv v0.40.0 Copyright © 2000-2025 mpv/MPlayer/mplayer2 projects.
   * Add multiple aliases for MPV.
   * Add useful mpv keybindings settings.
-  * Disk size = 7681712K. Space Used = 213000K. Runtime = 00:00:00:17.
+  * Disk size = 7635392K. Space Used = 213736K. Runtime = 00:00:00:17.
   * The following NEW packages will be installed:
   ```bash
 libaribb24-0t64 libass9 libavc1394-0 libavcodec61 libavdevice61

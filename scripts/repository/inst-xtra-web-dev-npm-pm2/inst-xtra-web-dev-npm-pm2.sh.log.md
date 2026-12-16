@@ -1,3 +1,3 @@
 * >>>>>>>>> Running inst-xtra-web-dev-npm-pm2.sh ...
   * Install pm2.
-  * Disk size = 9519340K. Space Used = 29532K. Runtime = 00:00:00:20.
+  * Disk size = 9482316K. Space Used = 29532K. Runtime = 00:00:00:17.

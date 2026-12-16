@@ -1,3 +1,3 @@
 * >>>>>>>>> Running inst-xtra-web-dev-npm-pnpm.sh ...
   * Install pnpm.
-  * Disk size = 9623180K. Space Used = 103840K. Runtime = 00:00:00:47.
+  * Disk size = 9586156K. Space Used = 103840K. Runtime = 00:00:00:55.

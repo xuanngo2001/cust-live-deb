@@ -1,7 +1,7 @@
 * >>>>>>>>> Running inst-min-con-xtra-findimagedupes.sh ...
   * After this operation, 221 MB of additional disk space will be used.
   * Install findimagedupes.
-  * Disk size = 2945340K. Space Used = 262876K. Runtime = 00:00:00:18.
+  * Disk size = 2914616K. Space Used = 262876K. Runtime = 00:00:00:13.
   * The following NEW packages will be installed:
   ```bash
 binutils binutils-common binutils-x86-64-linux-gnu cpp cpp-14

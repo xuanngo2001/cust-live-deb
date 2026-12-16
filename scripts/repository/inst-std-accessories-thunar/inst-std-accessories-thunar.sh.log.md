@@ -5,7 +5,7 @@
   * After this operation, 16.0 MB of additional disk space will be used.
   * Install Thunar file manager.
   * Insert Thunar in Accessories menu.
-  * Disk size = 5597580K. Space Used = 31084K. Runtime = 00:00:00:08.
+  * Disk size = 5554648K. Space Used = 31084K. Runtime = 00:00:00:07.
   * The following NEW packages will be installed:
   ```bash
 desktop-file-utils gnome-icon-theme librsvg2-common libthunarx-3-0 thunar

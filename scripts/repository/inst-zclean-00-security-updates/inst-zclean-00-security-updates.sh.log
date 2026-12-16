@@ -16,9 +16,9 @@ Hit:10 http://localhost/aptly-repo/master_trixie-non-free-firmware trixie InRele
 Hit:11 http://localhost/aptly-repo/master_trixie-non-free trixie InRelease
 Hit:12 http://localhost/aptly-repo/master_virtualbox-contrib trixie InRelease
 Hit:13 https://download.docker.com/linux/debian trixie InRelease
-Hit:14 https://dl.google.com/linux/chrome-stable/deb stable InRelease
+Hit:14 https://deb.nodesource.com/node_22.x nodistro InRelease
 Hit:15 https://packages.microsoft.com/repos/edge stable InRelease
-Hit:16 https://deb.nodesource.com/node_22.x nodistro InRelease
+Hit:16 https://dl.google.com/linux/chrome-stable/deb stable InRelease
 Hit:17 https://ngrok-agent.s3.amazonaws.com bookworm InRelease
 Hit:18 https://packages.cloud.google.com/apt cloud-sdk InRelease
 Reading package lists...
@@ -35,32 +35,29 @@ Building dependency tree...
 Reading state information...
 Calculating upgrade...
 The following packages will be upgraded:
-  dhcpcd-base google-chrome-stable google-cloud-cli microsoft-edge-stable
-4 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
-Need to get 446 MB of archives.
-After this operation, 50.0 MB of additional disk space will be used.
-Get:1 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 dhcpcd-base amd64 1:10.5.2-6~bpo13+1 [211 kB]
-Get:2 https://packages.microsoft.com/repos/edge stable/main amd64 microsoft-edge-stable amd64 159.0.4402.55-1 [207 MB]
-Get:3 https://dl.google.com/linux/chrome-stable/deb stable/main amd64 google-chrome-stable amd64 159.0.8154.107-1 [151 MB]
-Get:4 https://packages.cloud.google.com/apt cloud-sdk/main amd64 google-cloud-cli amd64 596.0.0-0 [87.6 MB]
-Fetched 446 MB in 12min 2s (618 kB/s)
-(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 155217 files and directories currently installed.)
-Preparing to unpack .../google-chrome-stable_159.0.8154.107-1_amd64.deb ...
-Unpacking google-chrome-stable (159.0.8154.107-1) over (158.0.8127.88-1) ...
+  dhcpcd-base linux-sysctl-defaults microsoft-edge-stable
+3 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Need to get 207 MB of archives.
+After this operation, 63.5 MB of additional disk space will be used.
+Get:1 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 dhcpcd-base amd64 1:10.5.3-2~bpo13+1 [212 kB]
+Get:2 http://localhost/aptly-repo/master_trixie-backports-main trixie-backports/main amd64 linux-sysctl-defaults all 4.17~bpo13+1 [6,040 B]
+Get:3 https://packages.microsoft.com/repos/edge stable/main amd64 microsoft-edge-stable amd64 159.0.4402.55-1 [207 MB]
+Fetched 207 MB in 2min 47s (1,240 kB/s)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 157143 files and directories currently installed.)
 Preparing to unpack .../microsoft-edge-stable_159.0.4402.55-1_amd64.deb ...
 Unpacking microsoft-edge-stable (159.0.4402.55-1) over (146.0.3856.62-1) ...
-Preparing to unpack .../dhcpcd-base_1%3a10.5.2-6~bpo13+1_amd64.deb ...
-Unpacking dhcpcd-base (1:10.5.2-6~bpo13+1) over (1:10.1.0-11+deb13u5) ...
-Preparing to unpack .../google-cloud-cli_596.0.0-0_amd64.deb ...
-Unpacking google-cloud-cli (596.0.0-0) over (594.0.1-0) ...
+Preparing to unpack .../dhcpcd-base_1%3a10.5.3-2~bpo13+1_amd64.deb ...
+Unpacking dhcpcd-base (1:10.5.3-2~bpo13+1) over (1:10.1.0-11+deb13u5) ...
+Preparing to unpack .../linux-sysctl-defaults_4.17~bpo13+1_all.deb ...
+Unpacking linux-sysctl-defaults (4.17~bpo13+1) over (4.12.1) ...
 Setting up microsoft-edge-stable (159.0.4402.55-1) ...
-Setting up google-chrome-stable (159.0.8154.107-1) ...
-Setting up google-cloud-cli (596.0.0-0) ...
-Setting up dhcpcd-base (1:10.5.2-6~bpo13+1) ...
+Setting up linux-sysctl-defaults (4.17~bpo13+1) ...
+Setting up dhcpcd-base (1:10.5.3-2~bpo13+1) ...
 Installing new version of config file /etc/dhcpcd.conf ...
 Creating group '_dhcpcd' with GID 985.
 Creating user '_dhcpcd' (DHCP Client Daemon) with UID 985 and GID 985.
-Processing triggers for libc-bin (2.41-12+deb13u5) ...
 Processing triggers for desktop-file-utils (0.28-1) ...
+Processing triggers for systemd (257.13-1~deb13u1) ...
+Processing triggers for procps (2:4.0.4-9) ...
 CLDS: * Install security updates at the ends.
-CLDS: * Disk size = 8686224K. Space Used = 488536K. Runtime = 00:00:13:43.
+CLDS: * Disk size = 8482384K. Space Used = 262520K. Runtime = 00:00:02:59.

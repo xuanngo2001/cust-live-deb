@@ -1,7 +1,7 @@
 * >>>>>>>>> Running inst-min-con-xtra-gnuplot-nox.sh ...
   * After this operation, 37.7 MB of additional disk space will be used.
   * Install gnuplot-nox.
-  * Disk size = 4068288K. Space Used = 50256K. Runtime = 00:00:00:07.
+  * Disk size = 4023544K. Space Used = 50232K. Runtime = 00:00:00:08.
   * The following NEW packages will be installed:
   ```bash
 aglfn fontconfig fontconfig-config fonts-dejavu-core fonts-dejavu-mono
