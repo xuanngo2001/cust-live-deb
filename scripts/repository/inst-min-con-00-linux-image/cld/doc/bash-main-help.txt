@@ -5,8 +5,7 @@ this_script=$(basename "${0}")
 DATE_TIME_STR=$(date +'%Y-%m-%d_%H.%M.%S')
 CURR_EXEC_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 #mkdir -p ${CURR_EXEC_DIR}/logs; exec > >(tee ${CURR_EXEC_DIR}/logs/${this_script}_${DATE_TIME_STR}.log) 2>&1
-echo "⭐ ============ ${this_script}: ${DATE_TIME_STR} ============"
-echo "💲 ./${this_script} $*"
+source logger.sh || true
 
 
   # (set -a; source .env; set +a; ./your_script.sh)
@@ -76,5 +75,3 @@ done
         # Direct explicit clean execution call matching your syntax requirement
         "$CURR_EXEC_DIR/ffmpeg-screenshots-file.sh" "${video_file}" "${total_screenshots}" "${start_offset_sec}" "${end_offset_sec}" || true
     done
-
-echo "@@@@@@@@@@EEEE ${this_script} 👍 EEEE@@@@@@@@@@"
