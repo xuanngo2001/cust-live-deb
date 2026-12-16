@@ -1,5 +1,9 @@
-# Auto start X window when logged in /dev/tty1.
+# Load ~/.profile (which also loads ~/.bashrc on Debian)
+if [ -f ~/.profile ]; then
+    . ~/.profile
+fi
 
+# Auto start X window when logged in /dev/tty1.
 if [ -z "$DISPLAY" ] && [ $(tty) == /dev/tty1 ]; then
     startx
 fi
