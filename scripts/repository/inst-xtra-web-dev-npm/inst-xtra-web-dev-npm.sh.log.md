@@ -1,17 +1,3 @@
 * >>>>>>>>> Running inst-xtra-web-dev-npm.sh ...
   * Install npm.
-<<<<<<< Updated upstream
-  * Disk size = 9766436K. Space Used = 34588K. Runtime = 00:00:00:04.
-  * The following NEW packages will be installed:
-  ```bash
-⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_15.00.11 ============
-💲 ./cld--shlog-pkg-installed-extract.sh /media/master/github/cust-live-deb/logs/inst-xtra-web-dev-npm.sh.log @@@@@@@@@@EEEE cld--shlog-pkg-installed-extract.sh
-=======
-  * Disk size = 9639016K. Space Used = 34588K. Runtime = 00:00:00:10.
-  * The following NEW packages will be installed:
-  ```bash
-⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-11-24_19.57.46 ============
-💲 ./cld--shlog-pkg-installed-extract.sh /media/master-02/github/cust-live-deb/logs/inst-xtra-web-dev-npm.sh.log @@@@@@@@@@EEEE cld--shlog-pkg-installed-extract.sh
->>>>>>> Stashed changes
-👍 EEEE@@@@@@@@@@
-  ```
+  * Disk size = 9657768K. Space Used = 34588K. Runtime = 00:00:00:22.

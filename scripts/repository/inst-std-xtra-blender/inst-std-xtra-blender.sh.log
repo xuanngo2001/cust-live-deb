@@ -4,7 +4,7 @@ Building dependency tree...
 Reading state information...
 libgl1-mesa-dri is already the newest version (26.1.6-1~bpo13+1).
 libgl1-mesa-dri set to manually installed.
-0 upgraded, 0 newly installed, 0 to remove and 2 not upgraded.
+0 upgraded, 0 newly installed, 0 to remove and 3 not upgraded.
 Reading package lists...
 Building dependency tree...
 Reading state information...
@@ -49,15 +49,9 @@ The following NEW packages will be installed:
   libpystring0 libqhull-r8.0 libraw23t64 librttopo1 libsocket++1
   libspatialite8t64 libspnav0 libsz2 libtbb12 libtbbbind-2-5 libtbbmalloc2
   liburiparser1 libxerces-c3.2t64 libyaml-cpp0.8 proj-data unixodbc-common
-<<<<<<< Updated upstream
-0 upgraded, 78 newly installed, 0 to remove and 2 not upgraded.
+0 upgraded, 78 newly installed, 0 to remove and 3 not upgraded.
 Need to get 131 MB of archives.
 After this operation, 567 MB of additional disk space will be used.
-=======
-0 upgraded, 76 newly installed, 0 to remove and 2 not upgraded.
-Need to get 128 MB of archives.
-After this operation, 556 MB of additional disk space will be used.
->>>>>>> Stashed changes
 Get:1 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 blender-data all 4.3.2+dfsg-2 [33.7 MB]
 Get:2 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 fonts-dejavu-extra all 2.37-8 [1,792 kB]
 Get:3 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 fonts-dejavu all 2.37-8 [27.9 kB]
@@ -75,7 +69,6 @@ Get:14 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libopenc
 Get:15 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libopenexr-3-1-30 amd64 3.1.13-2 [945 kB]
 Get:16 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 dcmtk-data all 3.6.9-5+deb13u3 [297 kB]
 Get:17 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libdcmtk19 amd64 3.6.9-5+deb13u3 [5,651 kB]
-<<<<<<< Updated upstream
 Get:18 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libgfortran5 amd64 14.2.0-19 [836 kB]
 Get:19 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 liblapack3 amd64 3.12.1-6 [2,447 kB]
 Get:20 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libopencv-core410 amd64 4.10.0+dfsg-5 [1,162 kB]
@@ -137,71 +130,9 @@ Get:75 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libpotra
 Get:76 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libpugixml1v5 amd64 1.14-2 [88.6 kB]
 Get:77 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libspnav0 amd64 1.2-1 [14.1 kB]
 Get:78 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 blender amd64 4.3.2+dfsg-2 [25.9 MB]
-Fetched 131 MB in 1s (181 MB/s)
-=======
-Get:18 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libopencv-core410 amd64 4.10.0+dfsg-5 [1,162 kB]
-Get:19 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libopencv-imgproc410 amd64 4.10.0+dfsg-5 [1,459 kB]
-Get:20 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libgphoto2-port12t64 amd64 2.5.31-4 [137 kB]
-Get:21 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libgphoto2-6t64 amd64 2.5.31-4 [760 kB]
-Get:22 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libgstreamer1.0-0 amd64 1.26.2-2 [1,421 kB]
-Get:23 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 liborc-0.4-0t64 amd64 1:0.4.41-1 [190 kB]
-Get:24 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 iso-codes all 4.18.0-1 [3,125 kB]
-Get:25 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libgstreamer-plugins-base1.0-0 amd64 1.26.2-1+deb13u2 [997 kB]
-Get:26 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 gdal-data all 3.10.3+dfsg-1 [403 kB]
-Get:27 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 gdal-plugins amd64 3.10.3+dfsg-1 [181 kB]
-Get:28 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libaec0 amd64 1.1.3-1+b1 [23.8 kB]
-Get:29 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libarpack2t64 amd64 3.9.1-6 [104 kB]
-Get:30 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libarmadillo14 amd64 1:14.2.3+dfsg-1+b1 [102 kB]
-Get:31 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libblosc1 amd64 1.21.5+ds-1+b2 [49.5 kB]
-Get:32 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libcfitsio10t64 amd64 4.6.2-2 [577 kB]
-Get:33 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libminizip1t64 amd64 1:1.3.dfsg+really1.3.1-1+deb13u1 [53.2 kB]
-Get:34 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libfreexl1 amd64 2.0.0-1+b3 [40.0 kB]
-Get:35 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libfyba0t64 amd64 4.1.1-11+b1 [113 kB]
-Get:36 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libgeos3.13.1 amd64 3.13.1-1 [970 kB]
-Get:37 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libgeos-c1t64 amd64 3.13.1-1 [102 kB]
-Get:38 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 proj-data all 9.6.0-1 [6,303 kB]
-Get:39 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libproj25 amd64 9.6.0-1 [1,453 kB]
-Get:40 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libgeotiff5 amd64 1.7.4-1 [68.3 kB]
-Get:41 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libsz2 amd64 1.1.3-1+b1 [8,080 B]
-Get:42 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libhdf4-0-alt amd64 4.3.0-1+b1 [269 kB]
-Get:43 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libhdf5-310 amd64 1.14.5+repack-3 [1,344 kB]
-Get:44 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 liburiparser1 amd64 0.9.8+dfsg-2 [45.5 kB]
-Get:45 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libkmlbase1t64 amd64 1.3.0-12+b2 [50.5 kB]
-Get:46 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libkmldom1t64 amd64 1.3.0-12+b2 [158 kB]
-Get:47 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libkmlengine1t64 amd64 1.3.0-12+b2 [80.1 kB]
-Get:48 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libhdf5-hl-310 amd64 1.14.5+repack-3 [69.3 kB]
-Get:49 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libnetcdf22 amd64 1:4.9.3-1 [517 kB]
-Get:50 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libodbc2 amd64 2.3.12-2+deb13u1 [151 kB]
-Get:51 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 unixodbc-common all 2.3.12-2+deb13u1 [8,732 B]
-Get:52 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libodbcinst2 amd64 2.3.12-2+deb13u1 [35.3 kB]
-Get:53 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libogdi4.1 amd64 4.1.1+ds-5 [217 kB]
-Get:54 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libpq5 amd64 17.12-0+deb13u1 [236 kB]
-Get:55 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libqhull-r8.0 amd64 2020.2-6+b2 [248 kB]
-Get:56 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 librttopo1 amd64 1.1.0-4 [179 kB]
-Get:57 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libspatialite8t64 amd64 5.1.0-3+b2 [1,864 kB]
-Get:58 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libxerces-c3.2t64 amd64 3.2.4+debian-1.3+b2 [898 kB]
-Get:59 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libgdal36 amd64 3.10.3+dfsg-1 [9,260 kB]
-Get:60 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libcharls2 amd64 2.4.2-2+b2 [91.9 kB]
-Get:61 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libsocket++1 amd64 1.12.13+git20131030.5d039ba-1+b2 [79.6 kB]
-Get:62 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libgdcm3.0t64 amd64 3.0.24-5+b3 [2,434 kB]
-Get:63 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libopencv-imgcodecs410 amd64 4.10.0+dfsg-5 [148 kB]
-Get:64 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libopencv-videoio410 amd64 4.10.0+dfsg-5 [275 kB]
-Get:65 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libboost-iostreams1.83.0 amd64 1.83.0-4.2 [254 kB]
-Get:66 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 liblog4cplus-2.0.5t64 amd64 2.0.8-1.1+b2 [200 kB]
-Get:67 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libopenvdb10.0t64 amd64 10.0.1-2.3+b1 [5,147 kB]
-Get:68 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libraw23t64 amd64 0.21.4-2+deb13u1 [391 kB]
-Get:69 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libopenimageio2.5 amd64 2.5.18.0+dfsg-1+b1 [2,900 kB]
-Get:70 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libopenxr-loader1 amd64 1.1.47~ds-2 [201 kB]
-Get:71 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libosdcpu3.6.0 amd64 3.6.0-3 [345 kB]
-Get:72 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libosdgpu3.6.0 amd64 3.6.0-3 [136 kB]
-Get:73 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libpotrace0 amd64 1.16-2+b2 [25.6 kB]
-Get:74 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libpugixml1v5 amd64 1.14-2 [88.6 kB]
-Get:75 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libspnav0 amd64 1.2-1 [14.1 kB]
-Get:76 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 blender amd64 4.3.2+dfsg-2 [25.9 MB]
-Fetched 128 MB in 1s (172 MB/s)
->>>>>>> Stashed changes
+Fetched 131 MB in 1s (138 MB/s)
 Selecting previously unselected package blender-data.
-(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 124363 files and directories currently installed.)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 123920 files and directories currently installed.)
 Preparing to unpack .../00-blender-data_4.3.2+dfsg-2_all.deb ...
 Unpacking blender-data (4.3.2+dfsg-2) ...
 Selecting previously unselected package fonts-dejavu-extra.
@@ -524,8 +455,4 @@ CLDS: * Install required packages for blender.
 CLDS: * Install blender3d.
 CLDS: * Insert Blender 3D menu in Graphics.
 CLDS: * http://download.blender.org/release/
-<<<<<<< Updated upstream
-CLDS: * Disk size = 8476780K. Space Used = 605256K. Runtime = 00:00:00:11.
-=======
-CLDS: * Disk size = 8334748K. Space Used = 591416K. Runtime = 00:00:00:15.
->>>>>>> Stashed changes
+CLDS: * Disk size = 8372676K. Space Used = 605248K. Runtime = 00:00:00:17.

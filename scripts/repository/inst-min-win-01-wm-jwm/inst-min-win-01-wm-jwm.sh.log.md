@@ -3,26 +3,16 @@
   * Install Window Manager jwm: JWM v2.4.6 by Joe Wingbermuehle.
   * Set .
   * Change X window manager: update-alternatives --config x-window-manager
-<<<<<<< Updated upstream
-  * Disk size = 5488008K. Space Used = 61836K. Runtime = 00:00:00:04.
+  * Disk size = 5381176K. Space Used = 61836K. Runtime = 00:00:00:07.
   * The following NEW packages will be installed:
   ```bash
-⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-12-10_15.00.08 ============
-💲 ./cld--shlog-pkg-installed-extract.sh /media/master/github/cust-live-deb/logs/inst-min-win-01-wm-jwm.sh.log adwaita-icon-theme at-spi2-common
-=======
-  * Disk size = 5357080K. Space Used = 61832K. Runtime = 00:00:00:07.
-  * The following NEW packages will be installed:
-  ```bash
-⭐ ============ cld--shlog-pkg-installed-extract.sh: 2026-11-24_19.57.39 ============
-💲 ./cld--shlog-pkg-installed-extract.sh /media/master-02/github/cust-live-deb/logs/inst-min-win-01-wm-jwm.sh.log adwaita-icon-theme at-spi2-common
->>>>>>> Stashed changes
-dbus-user-session dconf-gsettings-backend dconf-service exo-utils gtk-update-icon-cache
-hicolor-icon-theme jwm libatk1.0-0t64 libatk-bridge2.0-0t64 libatspi2.0-0t64
-libcairo-gobject2 libcloudproviders0 libcolord2 libdconf1 libexo-2-0
-libexo-common libgdk-pixbuf-2.0-0 libgdk-pixbuf2.0-common libgtk-3-0t64 libgtk-3-common
-libpam-systemd libpangoxft-1.0-0 librsvg2-2 libstartup-notification0 libutempter0
-libvte-2.91-0 libvte-2.91-common libwayland-cursor0 libwayland-egl1 libxcomposite1
-libxfce4ui-2-0 libxfce4ui-common libxfce4util7 libxfce4util-common libxfconf-0-3
-libxft2 libxi6 libxkbcommon0 libxres1 xfce4-terminal
-xfconf @@@@@@@@@@EEEE cld--shlog-pkg-installed-extract.sh 👍 EEEE@@@@@@@@@@
+adwaita-icon-theme at-spi2-common dbus-user-session dconf-gsettings-backend dconf-service
+exo-utils gtk-update-icon-cache hicolor-icon-theme jwm libatk1.0-0t64
+libatk-bridge2.0-0t64 libatspi2.0-0t64 libcairo-gobject2 libcloudproviders0 libcolord2
+libdconf1 libexo-2-0 libexo-common libgdk-pixbuf-2.0-0 libgdk-pixbuf2.0-common
+libgtk-3-0t64 libgtk-3-common libpam-systemd libpangoxft-1.0-0 librsvg2-2
+libstartup-notification0 libutempter0 libvte-2.91-0 libvte-2.91-common libwayland-cursor0
+libwayland-egl1 libxcomposite1 libxfce4ui-2-0 libxfce4ui-common libxfce4util7
+libxfce4util-common libxfconf-0-3 libxft2 libxi6 libxkbcommon0
+libxres1 xfce4-terminal xfconf
   ```
