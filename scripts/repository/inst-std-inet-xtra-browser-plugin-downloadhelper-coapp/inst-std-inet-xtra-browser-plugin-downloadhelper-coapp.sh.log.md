@@ -2,7 +2,7 @@
   * After this operation, 5,702 kB of additional disk space will be used.
   * Install downloadhelper Companion App to record JW Player live stream.
   * Install Video DownloadHelper browser extension and record JW player stream.
-  * Disk size = 6093964K. Space Used = 96412K. Runtime = 00:00:00:05.
+  * Disk size = 6093956K. Space Used = 96412K. Runtime = 00:00:00:04.
   * The following NEW packages will be installed:
   ```bash
 libasyncns0 libdecor-0-0 libflac14 libmpg123-0t64 libogg0

@@ -2,7 +2,7 @@
   * After this operation, 209 MB of additional disk space will be used.
   * After this operation, 1,622 kB of additional disk space will be used.
   * Install libegl-mesa0.
-  * Disk size = 5212700K. Space Used = 252548K. Runtime = 00:00:00:07.
+  * Disk size = 5212692K. Space Used = 252548K. Runtime = 00:00:00:16.
   * The following NEW packages will be installed:
   ```bash
 libdrm2 libdrm-amdgpu1 libdrm-common libdrm-intel1 libegl-mesa0

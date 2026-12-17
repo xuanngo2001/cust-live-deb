@@ -11,7 +11,7 @@
   * gcloud-crc32c 1.0.1
   * gsutil 5.39
   * preview 2026.12.14
-  * Disk size = 3973308K. Space Used = 1052680K. Runtime = 00:00:02:59.
+  * Disk size = 3973308K. Space Used = 1052672K. Runtime = 00:00:01:11.
   * The following NEW packages will be installed:
   ```bash
 google-cloud-cli

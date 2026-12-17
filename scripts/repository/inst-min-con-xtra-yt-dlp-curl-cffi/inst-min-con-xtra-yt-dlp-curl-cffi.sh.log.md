@@ -1,3 +1,3 @@
 * >>>>>>>>> Running inst-min-con-xtra-yt-dlp-curl-cffi.sh ...
   * Install curl-cffi for yt-dlp to impersonate: yt-dlp --impersonate Chrome-124
-  * Disk size = 4960140K. Space Used = 120564K. Runtime = 00:00:03:42.
+  * Disk size = 4960132K. Space Used = 120560K. Runtime = 00:00:00:37.

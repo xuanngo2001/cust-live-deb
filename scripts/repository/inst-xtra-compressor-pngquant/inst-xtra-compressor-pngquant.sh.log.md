@@ -1,7 +1,7 @@
 * >>>>>>>>> Running inst-xtra-compressor-pngquant.sh ...
   * After this operation, 63.5 kB of additional disk space will be used.
   * Install pngquant.
-  * Disk size = 8334756K. Space Used = 112K. Runtime = 00:00:00:02.
+  * Disk size = 8334756K. Space Used = 112K. Runtime = 00:00:07:42.
   * The following NEW packages will be installed:
   ```bash
 pngquant

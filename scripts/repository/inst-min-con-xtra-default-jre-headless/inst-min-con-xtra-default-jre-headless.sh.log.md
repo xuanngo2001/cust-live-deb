@@ -3,7 +3,7 @@
   * Install openjdk version "21.0.13" 2026-10-20.
   * To install JAVA binary: https://wiki.debian.org/JavaPackage.
   * JAVA_HOME="/usr/lib/jvm/java-21-openjdk-amd64/bin/java".
-  * Disk size = 2563120K. Space Used = 248748K. Runtime = 00:00:00:05.
+  * Disk size = 2563132K. Space Used = 248748K. Runtime = 00:00:00:06.
   * The following NEW packages will be installed:
   ```bash
 ca-certificates-java default-jre-headless java-common libjpeg62-turbo liblcms2-2

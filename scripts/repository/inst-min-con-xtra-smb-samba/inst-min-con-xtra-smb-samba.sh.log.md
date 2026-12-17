@@ -1,7 +1,7 @@
 * >>>>>>>>> Running inst-min-con-xtra-smb-samba.sh ...
   * After this operation, 78.9 MB of additional disk space will be used.
   * Install samba.
-  * Disk size = 4802772K. Space Used = 96072K. Runtime = 00:00:00:05.
+  * Disk size = 4802768K. Space Used = 96072K. Runtime = 00:00:00:04.
   * The following NEW packages will be installed:
   ```bash
 libavahi-client3 libavahi-common3 libavahi-common-data libcups2t64 libicu76

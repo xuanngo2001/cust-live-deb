@@ -7,7 +7,7 @@
   * Install zfs-dkms: version: 2.3.9-0+deb13u1, DKMS style package. DKMS vs KMOD, see http://zfsonlinux.org/generic-deb.html
   * Install zfs-initramfs to be able to boot from ZFS.
   * Import existing ZFS partitions: zpool import -a
-  * Disk size = 8219864K. Space Used = 50264K. Runtime = 00:00:05:24.
+  * Disk size = 8219856K. Space Used = 50224K. Runtime = 00:00:05:16.
   * The following NEW packages will be installed:
   ```bash
 build-essential* dkms* file libc6-dev* libdw1t64*

@@ -1,2 +1,2 @@
 * >>>>>>>>> Running inst-min-con-xtra-py-python3-pip-01-hatch.sh ...
-  * Disk size = 4694588K. Space Used = 85044K. Runtime = 00:00:03:27.
+  * Disk size = 4694584K. Space Used = 85044K. Runtime = 00:00:00:27.

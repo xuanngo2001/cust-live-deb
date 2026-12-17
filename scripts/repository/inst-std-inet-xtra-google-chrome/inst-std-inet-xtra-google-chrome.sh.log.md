@@ -6,7 +6,7 @@
   * Add google chrome alias, chrome.
   * Set default browser: update-alternatives --config x-www-browser.
   * Enable Flash: Run chrome://plugins and then disable and enable Flash. Test at https://www.google.com/finance?q=NASDAQ%3AAAPL
-  * Disk size = 6730860K. Space Used = 615932K. Runtime = 00:00:00:11.
+  * Disk size = 6730856K. Space Used = 615936K. Runtime = 00:00:00:09.
   * The following NEW packages will be installed:
   ```bash
 google-chrome-stable xdg-utils
