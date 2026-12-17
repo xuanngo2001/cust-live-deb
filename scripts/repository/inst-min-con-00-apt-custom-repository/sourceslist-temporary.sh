@@ -10,4 +10,3 @@ GF_ADD_SOURCE_LIST tmp "deb [signed-by=/etc/apt/keyrings/trusted.gpg] http://loc
 GF_ADD_SOURCE_LIST tmp "deb [signed-by=/etc/apt/keyrings/trusted.gpg] http://localhost/aptly-repo/master_trixie-main trixie main"
 GF_ADD_SOURCE_LIST tmp "deb [signed-by=/etc/apt/keyrings/trusted.gpg] http://localhost/aptly-repo/master_trixie-non-free-firmware trixie non-free-firmware"
 GF_ADD_SOURCE_LIST tmp "deb [signed-by=/etc/apt/keyrings/trusted.gpg] http://localhost/aptly-repo/master_trixie-non-free trixie non-free"
-GF_ADD_SOURCE_LIST tmp "deb [signed-by=/etc/apt/keyrings/trusted.gpg] http://localhost/aptly-repo/master_virtualbox-contrib trixie contrib"
