@@ -3,7 +3,7 @@
   * After this operation, 22.7 MB of additional disk space will be used.
   * Install CPU firmware: amd64-microcode.
   * Install CPU firmware: intel-microcode.
-  * Disk size = 1079580K. Space Used = 51056K. Runtime = 00:00:00:26.
+  * Disk size = 1131324K. Space Used = 51052K. Runtime = 00:00:00:19.
   * The following NEW packages will be installed:
   ```bash
 amd64-microcode intel-microcode iucode-tool

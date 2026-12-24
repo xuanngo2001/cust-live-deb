@@ -5,9 +5,9 @@
   * WARNING: Use this script only if backport repository doesn't work.
   * Install VirtualBox guest additions to Shared folder/clipboard, auto window scaling, etc.
   * Assumed packages installed: bzip2 & Xserver installed.
-  * VirtualBox guest additions installed: version: 7.2.8 r173730.
+  * VirtualBox guest additions installed: version: 7.2.24 r175303.
   * Delete [K]. Space used could be negative due to this deletion.
-  * Disk size = 9153968K. Space Used = 220624K. Runtime = 00:00:00:41.
+  * Disk size = 9208956K. Space Used = 220372K. Runtime = 00:00:02:12.
   * The following NEW packages will be installed:
   ```bash
 build-essential dkms dpkg-dev g++ g++-14

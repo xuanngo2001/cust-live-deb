@@ -143,7 +143,7 @@ Get:71 http://localhost/aptly-repo/master_deb-multimedia-main trixie/main amd64 
 Get:72 http://localhost/aptly-repo/master_deb-multimedia-main trixie/main amd64 libzimg2 amd64 1:3.0.5-dmo1+b1 [243 kB]
 Get:73 http://localhost/aptly-repo/master_deb-multimedia-main trixie/main amd64 libavfilter10 amd64 10:7.1.6-dmo1+deb13u1 [1,941 kB]
 Get:74 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libcaca0 amd64 0.99.beta20-5+deb13u1 [202 kB]
-Get:75 http://localhost/aptly-repo/master_deb-multimedia-main trixie/main amd64 libcdio19t64 amd64 1:2.2.0-dmo1+deb13u1 [211 kB]
+Get:75 http://localhost/aptly-repo/master_deb-multimedia-main trixie/main amd64 libcdio19t64 amd64 1:2.2.0-dmo1+deb13u3 [211 kB]
 Get:76 http://localhost/aptly-repo/master_deb-multimedia-main trixie/main amd64 libcdio-cdda2 amd64 10.2+2.0.2-dmo2 [17.5 kB]
 Get:77 http://localhost/aptly-repo/master_deb-multimedia-main trixie/main amd64 libcdio-paranoia2 amd64 10.2+2.0.2-dmo2 [17.2 kB]
 Get:78 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libdc1394-25 amd64 2.2.6-5 [111 kB]
@@ -165,9 +165,9 @@ Get:93 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libva-wa
 Get:94 http://localhost/aptly-repo/master_trixie-main trixie/main amd64 libxpresent1 amd64 1.0.1-1+b2 [9,816 B]
 Get:95 http://localhost/aptly-repo/master_deb-multimedia-main trixie/main amd64 vapoursynth amd64 72-dmo1 [1,057 kB]
 Get:96 http://localhost/aptly-repo/master_deb-multimedia-main trixie/main amd64 mpv amd64 1:0.40.0-dmo2+deb13u1 [1,316 kB]
-Fetched 55.6 MB in 1s (84.8 MB/s)
+Fetched 55.6 MB in 1s (91.7 MB/s)
 Selecting previously unselected package libaribb24-0t64:amd64.
-(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 122081 files and directories currently installed.)
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 122101 files and directories currently installed.)
 Preparing to unpack .../00-libaribb24-0t64_1%3a1.0.3-dmo6+b1_amd64.deb ...
 Unpacking libaribb24-0t64:amd64 (1:1.0.3-dmo6+b1) ...
 Selecting previously unselected package libunibreak6:amd64.
@@ -390,8 +390,8 @@ Selecting previously unselected package libcaca0:amd64.
 Preparing to unpack .../73-libcaca0_0.99.beta20-5+deb13u1_amd64.deb ...
 Unpacking libcaca0:amd64 (0.99.beta20-5+deb13u1) ...
 Selecting previously unselected package libcdio19t64:amd64.
-Preparing to unpack .../74-libcdio19t64_1%3a2.2.0-dmo1+deb13u1_amd64.deb ...
-Unpacking libcdio19t64:amd64 (1:2.2.0-dmo1+deb13u1) ...
+Preparing to unpack .../74-libcdio19t64_1%3a2.2.0-dmo1+deb13u3_amd64.deb ...
+Unpacking libcdio19t64:amd64 (1:2.2.0-dmo1+deb13u3) ...
 Selecting previously unselected package libcdio-cdda2:amd64.
 Preparing to unpack .../75-libcdio-cdda2_10.2+2.0.2-dmo2_amd64.deb ...
 Unpacking libcdio-cdda2:amd64 (10.2+2.0.2-dmo2) ...
@@ -478,7 +478,7 @@ Setting up libcodec2-1.2:amd64 (1.2.0-3) ...
 Setting up libaribb24-0t64:amd64 (1:1.0.3-dmo6+b1) ...
 Setting up libmysofa1:amd64 (1.3.3+dfsg-1) ...
 Setting up libdisplay-info2:amd64 (0.2.0-2) ...
-Setting up libcdio19t64:amd64 (1:2.2.0-dmo1+deb13u1) ...
+Setting up libcdio19t64:amd64 (1:2.2.0-dmo1+deb13u3) ...
 Setting up libebur128-1:amd64 (1.2.6-1+b2) ...
 Setting up libleptonica6:amd64 (1.84.1-4) ...
 Setting up libilbc3:amd64 (3.0.4-dmo2+b2) ...
@@ -562,4 +562,4 @@ Processing triggers for desktop-file-utils (0.28-1) ...
 CLDS: * Install Media Player: mpv v0.40.0 Copyright © 2000-2025 mpv/MPlayer/mplayer2 projects.
 CLDS: * Add multiple aliases for MPV.
 CLDS: * Add useful mpv keybindings settings.
-CLDS: * Disk size = 7635388K. Space Used = 213728K. Runtime = 00:00:00:14.
+CLDS: * Disk size = 7690952K. Space Used = 213728K. Runtime = 00:00:00:14.

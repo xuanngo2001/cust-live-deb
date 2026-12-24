@@ -3,7 +3,7 @@
   * After this operation, 419 kB of additional disk space will be used.
   * Install Monitor Switcher: lxrandr.
   * Add lxrandr key binding.
-  * Disk size = 7704460K. Space Used = 944K. Runtime = 00:00:00:01.
+  * Disk size = 7760032K. Space Used = 952K. Runtime = 00:00:00:02.
   * The following NEW packages will be installed:
   ```bash
 lxrandr x11-xserver-utils

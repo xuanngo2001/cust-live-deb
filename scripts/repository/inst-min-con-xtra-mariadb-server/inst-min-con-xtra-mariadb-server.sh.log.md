@@ -2,7 +2,7 @@
   * After this operation, 197 MB of additional disk space will be used.
   * Install mariadb-server.
   * Set root password to [password].
-  * Disk size = 4385404K. Space Used = 356896K. Runtime = 00:00:00:18.
+  * Disk size = 4439724K. Space Used = 356896K. Runtime = 00:00:00:08.
   * The following NEW packages will be installed:
   ```bash
 galera-4 gawk libaio1t64 libconfig-inifiles-perl libdbi-perl

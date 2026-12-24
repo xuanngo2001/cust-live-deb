@@ -1,3 +1,3 @@
 * >>>>>>>>> Running inst-zclean-01-pip-purge.sh ...
   * Delete python packages to reduce size: ~/.cache/pip
-  * Disk size = 8190568K. Space Used = -77848K. Runtime = 00:00:00:01.
+  * Disk size = 8247188K. Space Used = -77540K. Runtime = 00:00:00:01.

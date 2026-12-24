@@ -1,7 +1,7 @@
 CLDS:>>>>>>>>> Running inst-min-con-xtra-gcp-google-cloud-cli.sh ...
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0100   1022 100   1022   0      0   2798      0                              0100   1022 100   1022   0      0   2798      0                              0100   1022 100   1022   0      0   2798      0                              0
+  0      0   0      0   0      0      0      0                              0100   1022 100   1022   0      0   3832      0                              0100   1022 100   1022   0      0   3831      0                              0100   1022 100   1022   0      0   3831      0                              0
 deb [signed-by=/usr/share/keyrings/cloud.google.gpg] https://packages.cloud.google.com/apt cloud-sdk main
 Reading package lists...
 Building dependency tree...
@@ -15,26 +15,26 @@ The following NEW packages will be installed:
 0 upgraded, 1 newly installed, 0 to remove and 3 not upgraded.
 Need to get 87.6 MB of archives.
 After this operation, 444 MB of additional disk space will be used.
-Get:1 http://localhost/aptly-repo/master_google-cloud-main cloud-sdk/main amd64 google-cloud-cli amd64 596.0.0-0 [87.6 MB]
-Fetched 87.6 MB in 1s (143 MB/s)
+Get:1 http://localhost/aptly-repo/master_google-cloud-main cloud-sdk/main amd64 google-cloud-cli amd64 596.0.2-0 [87.6 MB]
+Fetched 87.6 MB in 1s (171 MB/s)
 Selecting previously unselected package google-cloud-cli.
-(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 54590 files and directories currently installed.)
-Preparing to unpack .../google-cloud-cli_596.0.0-0_amd64.deb ...
-Unpacking google-cloud-cli (596.0.0-0) ...
-Setting up google-cloud-cli (596.0.0-0) ...
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 54616 files and directories currently installed.)
+Preparing to unpack .../google-cloud-cli_596.0.2-0_amd64.deb ...
+Unpacking google-cloud-cli (596.0.2-0) ...
+Setting up google-cloud-cli (596.0.2-0) ...
 Processing triggers for libc-bin (2.41-12+deb13u5) ...
 W: Target Packages (main/binary-amd64/Packages) is configured multiple times in /etc/apt/sources.list:1 and /etc/apt/sources.list:10
 W: Target Packages (main/binary-all/Packages) is configured multiple times in /etc/apt/sources.list:1 and /etc/apt/sources.list:10
 W: Target Translations (main/i18n/Translation-en_US) is configured multiple times in /etc/apt/sources.list:1 and /etc/apt/sources.list:10
 W: Target Translations (main/i18n/Translation-en) is configured multiple times in /etc/apt/sources.list:1 and /etc/apt/sources.list:10
-⭐ ============ gcp-numpy--install.sh: 2026-12-17_00.02.21 ============
+⭐ ============ gcp-numpy--install.sh: 2026-12-24_01.54.45 ============
 💲 ./gcp-numpy--install.sh 
 Requirement already satisfied: pip in /usr/lib/google-cloud-sdk/platform/bundledpythonunix/lib/python3.14/site-packages (26.3.1)
 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
 Collecting numpy
   Downloading numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
 Downloading numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 1.4 MB/s  0:00:11
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 263.2 kB/s  0:00:56
 Installing collected packages: numpy
 Successfully installed numpy-2.5.5
 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
@@ -42,13 +42,13 @@ WARNING: Running pip as the 'root' user can result in broken permissions and con
 @@@@@@@@@@EEEE gcp-numpy--install.sh 👍 EEEE@@@@@@@@@@
 CLDS: * Install google-cloud-cli.
 CLDS: * Install numpy for gcloud IAP tunnel performance.
-CLDS: * Google Cloud SDK 596.0.0
-CLDS: * alpha 2026.12.14
-CLDS: * beta 2026.12.14
+CLDS: * Google Cloud SDK 596.0.2
+CLDS: * alpha 2026.12.23
+CLDS: * beta 2026.12.23
 CLDS: * bq 2.1.43
 CLDS: * bundled-python3-unix 3.14.11
-CLDS: * core 2026.12.14
-CLDS: * gcloud-crc32c 1.0.1
+CLDS: * core 2026.12.23
+CLDS: * gcloud-crc32c 1.0.2
 CLDS: * gsutil 5.39
-CLDS: * preview 2026.12.14
-CLDS: * Disk size = 3973308K. Space Used = 1052672K. Runtime = 00:00:01:11.
+CLDS: * preview 2026.12.23
+CLDS: * Disk size = 4027616K. Space Used = 1052708K. Runtime = 00:00:02:06.

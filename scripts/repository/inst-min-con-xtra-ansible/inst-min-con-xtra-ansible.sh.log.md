@@ -2,7 +2,7 @@
   * After this operation, 276 MB of additional disk space will be used.
   * Install ansible.
   * sshpass: to allow passing username and password on the fly.
-  * Disk size = 2241584K. Space Used = 582604K. Runtime = 00:00:07:03.
+  * Disk size = 2293352K. Space Used = 582620K. Runtime = 00:00:00:42.
   * The following NEW packages will be installed:
   ```bash
 ansible ansible-core ca-certificates ieee-data libcbor0.10

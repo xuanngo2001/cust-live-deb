@@ -1,7 +1,7 @@
 * >>>>>>>>> Running inst-std-xtra-opw-php-mbstring.sh ...
   * After this operation, 1,979 kB of additional disk space will be used.
   * Install php-mbstring.
-  * Disk size = 8329968K. Space Used = 2648K. Runtime = 00:00:00:02.
+  * Disk size = 8385192K. Space Used = 2652K. Runtime = 00:00:00:03.
   * The following NEW packages will be installed:
   ```bash
 libonig5 php8.4-mbstring php-mbstring
