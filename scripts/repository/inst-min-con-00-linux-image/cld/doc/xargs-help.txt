@@ -35,5 +35,10 @@
     # List files in order | Remove the top 5 from the list | Delete all remaining files listed.
     \ls -1 listings.db_*.7z | sort | head -n -5 | xargs rm -f
 
+# Delete files listed in file.txt
+    cat 300mb.clean.txt | tr '\n' '\0' | xargs -0 rm --
+    # Dry run
+        cat 300mb.clean.txt | tr '\n' '\0' | xargs -0 echo rm --
+
 echo {1..8} | parallel -N2 echo {1} {2}
 https://unix.stackexchange.com/questions/178191/multiple-arguments-using-xargs
